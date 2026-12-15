@@ -1,0 +1,7 @@
+# Only publish listed project music. Keep third-party recordings local.
+/bgm/*
+!/bgm/README.md
+!/bgm/Inbox Bounce II.mp3
+!/bgm/The Unbeaten - Astra.mp3
+**/.DS_Store
+**/Thumbs.db
