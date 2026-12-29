@@ -1,0 +1,85 @@
+{
+  "rankings": [
+    {
+      "player_id": "7",
+      "player": "GPT-6.2-Sol",
+      "solo_elo": 368.42,
+      "best_team": "磐锋",
+      "team_elo": 398.78,
+      "final_score": 383.6,
+      "rank": 1
+    },
+    {
+      "player_id": "1",
+      "player": "GPT-6.1-Terra",
+      "solo_elo": 257.2,
+      "best_team": "磐锋",
+      "team_elo": 398.78,
+      "final_score": 327.99,
+      "rank": 2
+    },
+    {
+      "player_id": "6",
+      "player": "Gemini-4-Neon",
+      "solo_elo": 404.64,
+      "best_team": "Aegis",
+      "team_elo": 234.54,
+      "final_score": 319.59,
+      "rank": 3
+    },
+    {
+      "player_id": "3",
+      "player": "Gemini-4-Hydrogen",
+      "solo_elo": 294.38,
+      "best_team": "Atlas",
+      "team_elo": 265.29,
+      "final_score": 279.835,
+      "rank": 4
+    },
+    {
+      "player_id": "4",
+      "player": "GLM-5.3",
+      "solo_elo": -64.18,
+      "best_team": "磐锋",
+      "team_elo": 398.78,
+      "final_score": 167.3,
+      "rank": 5
+    },
+    {
+      "player_id": "8",
+      "player": "Step-5",
+      "solo_elo": -62.16,
+      "best_team": "Atlas",
+      "team_elo": 265.29,
+      "final_score": 101.565,
+      "rank": 6
+    },
+    {
+      "player_id": "2",
+      "player": "Deepseek",
+      "solo_elo": -161.79,
+      "best_team": "河隼",
+      "team_elo": 217.35,
+      "final_score": 27.78,
+      "rank": 7
+    },
+    {
+      "player_id": "5",
+      "player": "Qwen-4-Max",
+      "solo_elo": -209.68,
+      "best_team": "Nova",
+      "team_elo": 136.58,
+      "final_score": -36.55,
+      "rank": 8
+    },
+    {
+      "player_id": "9",
+      "player": "豆包",
+      "solo_elo": -295.95,
+      "best_team": "龙",
+      "team_elo": -103.54,
+      "final_score": -199.745,
+      "rank": 9
+    }
+  ]
+}

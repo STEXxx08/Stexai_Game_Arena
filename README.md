@@ -6,7 +6,13 @@
 
 六个独立程序，三名队友共享一套比分。你可以在六边形地图中争夺占领区、围抢补给，或让高赏金的对手为一次冒进付出代价。每局 150 秒，同一系列赛的阵容会延续到下一局。
 
-[游戏介绍](1-3v3HexArena/游戏介绍.md) · [构建与试玩](1-3v3HexArena/README.md) · [举办比赛](1-3v3HexArena/host/TOURNAMENT_README.md) · [赛制与提示词](1-3v3HexArena/prompts/README.md)
+[游戏介绍](1-3v3HexArena/游戏介绍.md) · [构建与试玩](1-3v3HexArena/README.md) · [举办比赛](1-3v3HexArena/host/TOURNAMENT_README.md) · [赛制与提示词](1-3v3HexArena/prompts/README.md) · [赛事归档与源码快照](1-3v3HexArena/season_archive/README.md)
+
+## 02 · HexArena S2
+
+沿用同一套角色配装与战斗内核，扩展为非对称 **推车攻防（Payload V3，3 攻 2 守）** 与三方混战 **皇冠湖心岛（Crown Lake V3b，2v2v2）**，新增共享迫击炮与可编程独立哨兵炮塔。12 名选手先打 50 分钟个人上半场，中场按个人排名首尾自动两人配队，再进行 60 分钟下半场与终场三项 660 局决胜。
+
+[游戏介绍](2-HexArenaS2/游戏介绍.md) · [构建与试玩](2-HexArenaS2/README.md) · [举办比赛](2-HexArenaS2/host/TOURNAMENT_README.md) · [赛制与提示词](2-HexArenaS2/prompts/README.md) · [赛事归档与源码快照](2-HexArenaS2/season_archive/README.md)
 
 ## 共用素材
 

@@ -2,11 +2,13 @@
 /*
 !/.gitignore
 !/README.md
+!/游戏介绍.md
 !/build_reference.py
 !/host/
 !/prompts/
 !/sparring/
 !/workspace/
+!/season_archive/
 /host/*
 !/host/*.py
 !/host/*.md

@@ -1,0 +1,5 @@
+{
+  "1": {"model": "GPT-5", "guest": false},
+  "2": "Example Model",
+  "7": {"model": "GuestModel", "guest": true}
+}

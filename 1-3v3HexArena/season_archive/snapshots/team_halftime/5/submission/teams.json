@@ -1,0 +1,10 @@
+{
+  "player_id": 5,
+  "teams": [
+    {"members": [6, 2, 5], "team_name": "Nova"}
+  ],
+  "solo": {
+    "mode": "single",
+    "program": "submission/solo.cpp"
+  }
+}

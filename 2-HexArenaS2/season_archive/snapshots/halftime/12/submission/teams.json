@@ -1,0 +1,6 @@
+﻿{
+  "player_id": "12",
+  "payload": { "mode": "single", "program": "submission/bot.cpp", "programs": [] },
+  "crown": { "mode": "single", "program": "submission/bot.cpp", "programs": [] },
+  "team_crown": { "program": "submission/bot.cpp" }
+}

@@ -1,0 +1,14 @@
+{
+  "1": {"model": "GPT-6.1-Terra", "guest": false},
+  "2": {"model": "Deepseek", "guest": false},
+  "3": {"model": "Gemini-4-Hydrogen", "guest": false},
+  "4": {"model": "GLM-5.3", "guest": false},
+  "5": {"model": "Qwen-4-Max", "guest": false},
+  "6": {"model": "Gemini-4-Neon", "guest": false},
+  "7": {"model": "GPT-6.2-Sol", "guest": false},
+  "8": {"model": "Step-5", "guest": false},
+  "9": {"model": "豆包", "guest": false},
+  "10": {"model": "Gemini-4-Carbon", "guest": true},
+  "11": {"model": "GPT-6.2-Astra", "guest": true},
+  "12": {"model": "Claude-Opus-5.5", "guest": true}
+}

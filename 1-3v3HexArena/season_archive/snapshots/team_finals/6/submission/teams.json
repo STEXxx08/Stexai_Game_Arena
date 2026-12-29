@@ -1,0 +1,17 @@
+{
+  "player_id": 6,
+  "teams": [
+    {
+      "members": [6, 8, 4],
+      "team_name": "Aegis"
+    },
+    {
+      "members": [6, 2, 5],
+      "team_name": "Nova"
+    }
+  ],
+  "solo": {
+    "mode": "single",
+    "program": "submission/solo.cpp"
+  }
+}

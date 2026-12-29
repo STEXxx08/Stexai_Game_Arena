@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "protocol_version": 3,
+  "s2_tournament_modes": ["payload", "crown"],
+  "online_supported_modes": ["classic", "payload", "crown"],
+  "unified_actions": {
+    "9": "facility_use(pad, x, y)",
+    "10": "facility_rebuild(pad, 0, 0)"
+  },
+  "modes": {
+    "classic": {
+      "n_teams": 2,
+      "seats_per_team": 3,
+      "active_seats": 6,
+      "default_steps": 3000,
+      "coord_mode": "team_mirror_y",
+      "series_rounds": 2,
+      "legacy_protocol": "HEXARENA3V3 2",
+      "maps": [
+        "maps/classic/default.json",
+        "maps/classic/riverside.json",
+        "maps/classic/crosshair.json"
+      ]
+    },
+    "payload": {
+      "n_teams": 2,
+      "seats_per_team": [3, 2],
+      "active_seats": 5,
+      "disabled_slot": 5,
+      "default_steps": 2400,
+      "default_variant": 14,
+      "coord_mode": "team_mirror_y",
+      "series_rounds": 2,
+      "maps": [
+        "maps/payload/v3.json"
+      ],
+      "builtin_fallback": "v3map.inc"
+    },
+    "crown": {
+      "n_teams": 3,
+      "seats_per_team": 2,
+      "active_seats": 6,
+      "default_steps": 3000,
+      "coord_mode": "world_abs",
+      "series_rounds": 3,
+      "hide_invisible_crown_holder": true,
+      "maps": [
+        "maps/crown/lake-v3b.map"
+      ],
+      "reference_maps": [
+        "maps/crown/lake.map"
+      ]
+    }
+  }
+}

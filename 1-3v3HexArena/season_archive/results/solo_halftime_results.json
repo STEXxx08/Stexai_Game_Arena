@@ -1,0 +1,5416 @@
+{
+  "table": [
+    {
+      "idx": 10,
+      "id": "GPT-6.2-Astra",
+      "name": "GPT-6.2-Astra",
+      "members": [
+        "GPT-6.2-Astra"
+      ],
+      "participants": [
+        "GPT-6.2-Astra"
+      ],
+      "games": 44,
+      "w": 44,
+      "d": 0,
+      "l": 0,
+      "pts": 132,
+      "pf": 16411,
+      "pa": 2430,
+      "faults": 0,
+      "elo": 578.09,
+      "rate": 1.0,
+      "diff": 13981,
+      "avg_pf": 372.97727272727275,
+      "rank": 1,
+      "player_ids": [
+        "11"
+      ]
+    },
+    {
+      "idx": 6,
+      "id": "GPT-6.2-Sol",
+      "name": "GPT-6.2-Sol",
+      "members": [
+        "GPT-6.2-Sol"
+      ],
+      "participants": [
+        "GPT-6.2-Sol"
+      ],
+      "games": 44,
+      "w": 36,
+      "d": 0,
+      "l": 8,
+      "pts": 108,
+      "pf": 13518,
+      "pa": 5208,
+      "faults": 0,
+      "elo": 347.46,
+      "rate": 0.8181818181818182,
+      "diff": 8310,
+      "avg_pf": 307.22727272727275,
+      "rank": 2,
+      "player_ids": [
+        "7"
+      ]
+    },
+    {
+      "idx": 5,
+      "id": "Gemini-4-Neon",
+      "name": "Gemini-4-Neon",
+      "members": [
+        "Gemini-4-Neon"
+      ],
+      "participants": [
+        "Gemini-4-Neon"
+      ],
+      "games": 44,
+      "w": 36,
+      "d": 0,
+      "l": 8,
+      "pts": 108,
+      "pf": 11281,
+      "pa": 3476,
+      "faults": 0,
+      "elo": 390.92,
+      "rate": 0.8181818181818182,
+      "diff": 7805,
+      "avg_pf": 256.3863636363636,
+      "rank": 3,
+      "player_ids": [
+        "6"
+      ]
+    },
+    {
+      "idx": 2,
+      "id": "Gemini-4-Hydrogen",
+      "name": "Gemini-4-Hydrogen",
+      "members": [
+        "Gemini-4-Hydrogen"
+      ],
+      "participants": [
+        "Gemini-4-Hydrogen"
+      ],
+      "games": 44,
+      "w": 32,
+      "d": 0,
+      "l": 12,
+      "pts": 96,
+      "pf": 10883,
+      "pa": 6541,
+      "faults": 0,
+      "elo": 255.84,
+      "rate": 0.7272727272727273,
+      "diff": 4342,
+      "avg_pf": 247.3409090909091,
+      "rank": 4,
+      "player_ids": [
+        "3"
+      ]
+    },
+    {
+      "idx": 0,
+      "id": "GPT-6.1-Terra",
+      "name": "GPT-6.1-Terra",
+      "members": [
+        "GPT-6.1-Terra"
+      ],
+      "participants": [
+        "GPT-6.1-Terra"
+      ],
+      "games": 44,
+      "w": 31,
+      "d": 0,
+      "l": 13,
+      "pts": 93,
+      "pf": 13878,
+      "pa": 6897,
+      "faults": 0,
+      "elo": 275.87,
+      "rate": 0.7045454545454546,
+      "diff": 6981,
+      "avg_pf": 315.40909090909093,
+      "rank": 5,
+      "player_ids": [
+        "1"
+      ]
+    },
+    {
+      "idx": 9,
+      "id": "Gemini-4-Carbon",
+      "name": "Gemini-4-Carbon",
+      "members": [
+        "Gemini-4-Carbon"
+      ],
+      "participants": [
+        "Gemini-4-Carbon"
+      ],
+      "games": 44,
+      "w": 23,
+      "d": 0,
+      "l": 21,
+      "pts": 69,
+      "pf": 9696,
+      "pa": 6900,
+      "faults": 0,
+      "elo": 28.91,
+      "rate": 0.5227272727272727,
+      "diff": 2796,
+      "avg_pf": 220.36363636363637,
+      "rank": 6,
+      "player_ids": [
+        "10"
+      ]
+    },
+    {
+      "idx": 11,
+      "id": "Claude-Opus-5.5",
+      "name": "Claude-Opus-5.5",
+      "members": [
+        "Claude-Opus-5.5"
+      ],
+      "participants": [
+        "Claude-Opus-5.5"
+      ],
+      "games": 44,
+      "w": 21,
+      "d": 0,
+      "l": 23,
+      "pts": 63,
+      "pf": 9691,
+      "pa": 8018,
+      "faults": 0,
+      "elo": 60.43,
+      "rate": 0.4772727272727273,
+      "diff": 1673,
+      "avg_pf": 220.25,
+      "rank": 7,
+      "player_ids": [
+        "12"
+      ]
+    },
+    {
+      "idx": 7,
+      "id": "Step-5",
+      "name": "Step-5",
+      "members": [
+        "Step-5"
+      ],
+      "participants": [
+        "Step-5"
+      ],
+      "games": 44,
+      "w": 16,
+      "d": 0,
+      "l": 28,
+      "pts": 48,
+      "pf": 7125,
+      "pa": 12596,
+      "faults": 0,
+      "elo": -146.15,
+      "rate": 0.36363636363636365,
+      "diff": -5471,
+      "avg_pf": 161.9318181818182,
+      "rank": 8,
+      "player_ids": [
+        "8"
+      ]
+    },
+    {
+      "idx": 1,
+      "id": "Deepseek",
+      "name": "Deepseek",
+      "members": [
+        "Deepseek"
+      ],
+      "participants": [
+        "Deepseek"
+      ],
+      "games": 44,
+      "w": 13,
+      "d": 0,
+      "l": 31,
+      "pts": 39,
+      "pf": 5127,
+      "pa": 12212,
+      "faults": 0,
+      "elo": -178.8,
+      "rate": 0.29545454545454547,
+      "diff": -7085,
+      "avg_pf": 116.52272727272727,
+      "rank": 9,
+      "player_ids": [
+        "2"
+      ]
+    },
+    {
+      "idx": 4,
+      "id": "Qwen-4-Max",
+      "name": "Qwen-4-Max",
+      "members": [
+        "Qwen-4-Max"
+      ],
+      "participants": [
+        "Qwen-4-Max"
+      ],
+      "games": 44,
+      "w": 8,
+      "d": 0,
+      "l": 36,
+      "pts": 24,
+      "pf": 6165,
+      "pa": 14162,
+      "faults": 0,
+      "elo": -236.33,
+      "rate": 0.18181818181818182,
+      "diff": -7997,
+      "avg_pf": 140.11363636363637,
+      "rank": 10,
+      "player_ids": [
+        "5"
+      ]
+    },
+    {
+      "idx": 3,
+      "id": "GLM-5.3",
+      "name": "GLM-5.3",
+      "members": [
+        "GLM-5.3"
+      ],
+      "participants": [
+        "GLM-5.3"
+      ],
+      "games": 44,
+      "w": 4,
+      "d": 0,
+      "l": 40,
+      "pts": 12,
+      "pf": 3222,
+      "pa": 14137,
+      "faults": 0,
+      "elo": -292.19,
+      "rate": 0.09090909090909091,
+      "diff": -10915,
+      "avg_pf": 73.22727272727273,
+      "rank": 11,
+      "player_ids": [
+        "4"
+      ]
+    },
+    {
+      "idx": 8,
+      "id": "豆包",
+      "name": "豆包",
+      "members": [
+        "豆包"
+      ],
+      "participants": [
+        "豆包"
+      ],
+      "games": 44,
+      "w": 0,
+      "d": 0,
+      "l": 44,
+      "pts": 0,
+      "pf": 2773,
+      "pa": 17193,
+      "faults": 0,
+      "elo": -350.67,
+      "rate": 0.0,
+      "diff": -14420,
+      "avg_pf": 63.02272727272727,
+      "rank": 12,
+      "player_ids": [
+        "9"
+      ]
+    }
+  ],
+  "with_sparring_table": [
+    {
+      "idx": 10,
+      "id": "GPT-6.2-Astra",
+      "name": "GPT-6.2-Astra",
+      "members": [
+        "GPT-6.2-Astra"
+      ],
+      "participants": [
+        "GPT-6.2-Astra"
+      ],
+      "games": 72,
+      "w": 72,
+      "d": 0,
+      "l": 0,
+      "pts": 216,
+      "pf": 24678,
+      "pa": 4607,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": 578.09,
+      "rate": 1.0,
+      "diff": 20071,
+      "avg_pf": 342.75,
+      "rank": 1,
+      "player_ids": [
+        "11"
+      ]
+    },
+    {
+      "idx": 5,
+      "id": "Gemini-4-Neon",
+      "name": "Gemini-4-Neon",
+      "members": [
+        "Gemini-4-Neon"
+      ],
+      "participants": [
+        "Gemini-4-Neon"
+      ],
+      "games": 72,
+      "w": 57,
+      "d": 1,
+      "l": 14,
+      "pts": 172,
+      "pf": 15611,
+      "pa": 5697,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": 390.92,
+      "rate": 0.7962962962962963,
+      "diff": 9914,
+      "avg_pf": 216.81944444444446,
+      "rank": 2,
+      "player_ids": [
+        "6"
+      ]
+    },
+    {
+      "idx": 6,
+      "id": "GPT-6.2-Sol",
+      "name": "GPT-6.2-Sol",
+      "members": [
+        "GPT-6.2-Sol"
+      ],
+      "participants": [
+        "GPT-6.2-Sol"
+      ],
+      "games": 72,
+      "w": 55,
+      "d": 1,
+      "l": 16,
+      "pts": 166,
+      "pf": 20102,
+      "pa": 10044,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": 347.46,
+      "rate": 0.7685185185185185,
+      "diff": 10058,
+      "avg_pf": 279.19444444444446,
+      "rank": 3,
+      "player_ids": [
+        "7"
+      ]
+    },
+    {
+      "idx": -1,
+      "id": "strong_sparring",
+      "name": "strong_sparring",
+      "members": [],
+      "participants": [
+        "strong_balanced",
+        "strong_melee",
+        "strong_ranged",
+        "strong_sniper"
+      ],
+      "is_sparring": true,
+      "sparring_tier": "strong_sparring",
+      "games": 288,
+      "w": 202,
+      "d": 4,
+      "l": 82,
+      "pts": 610,
+      "pf": 59844,
+      "pa": 34433,
+      "faults": 0,
+      "elo": 285.87,
+      "rate": 0.7060185185185185,
+      "diff": 25411,
+      "avg_pf": 207.79166666666666,
+      "rank": 4,
+      "player_ids": []
+    },
+    {
+      "idx": 0,
+      "id": "GPT-6.1-Terra",
+      "name": "GPT-6.1-Terra",
+      "members": [
+        "GPT-6.1-Terra"
+      ],
+      "participants": [
+        "GPT-6.1-Terra"
+      ],
+      "games": 72,
+      "w": 50,
+      "d": 0,
+      "l": 22,
+      "pts": 150,
+      "pf": 20723,
+      "pa": 11157,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": 275.87,
+      "rate": 0.6944444444444444,
+      "diff": 9566,
+      "avg_pf": 287.81944444444446,
+      "rank": 5,
+      "player_ids": [
+        "1"
+      ]
+    },
+    {
+      "idx": 2,
+      "id": "Gemini-4-Hydrogen",
+      "name": "Gemini-4-Hydrogen",
+      "members": [
+        "Gemini-4-Hydrogen"
+      ],
+      "participants": [
+        "Gemini-4-Hydrogen"
+      ],
+      "games": 72,
+      "w": 50,
+      "d": 0,
+      "l": 22,
+      "pts": 150,
+      "pf": 16571,
+      "pa": 11139,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": 255.84,
+      "rate": 0.6944444444444444,
+      "diff": 5432,
+      "avg_pf": 230.15277777777777,
+      "rank": 6,
+      "player_ids": [
+        "3"
+      ]
+    },
+    {
+      "idx": -1,
+      "id": "mid_sparring",
+      "name": "mid_sparring",
+      "members": [],
+      "participants": [
+        "mid_balanced",
+        "mid_extreme_top"
+      ],
+      "is_sparring": true,
+      "sparring_tier": "mid_sparring",
+      "games": 144,
+      "w": 66,
+      "d": 0,
+      "l": 78,
+      "pts": 198,
+      "pf": 28218,
+      "pa": 24954,
+      "faults": 0,
+      "elo": 68.44,
+      "rate": 0.4583333333333333,
+      "diff": 3264,
+      "avg_pf": 195.95833333333334,
+      "rank": 7,
+      "player_ids": []
+    },
+    {
+      "idx": 11,
+      "id": "Claude-Opus-5.5",
+      "name": "Claude-Opus-5.5",
+      "members": [
+        "Claude-Opus-5.5"
+      ],
+      "participants": [
+        "Claude-Opus-5.5"
+      ],
+      "games": 72,
+      "w": 33,
+      "d": 0,
+      "l": 39,
+      "pts": 99,
+      "pf": 14731,
+      "pa": 13580,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": 60.43,
+      "rate": 0.4583333333333333,
+      "diff": 1151,
+      "avg_pf": 204.59722222222223,
+      "rank": 8,
+      "player_ids": [
+        "12"
+      ]
+    },
+    {
+      "idx": 9,
+      "id": "Gemini-4-Carbon",
+      "name": "Gemini-4-Carbon",
+      "members": [
+        "Gemini-4-Carbon"
+      ],
+      "participants": [
+        "Gemini-4-Carbon"
+      ],
+      "games": 72,
+      "w": 29,
+      "d": 0,
+      "l": 43,
+      "pts": 87,
+      "pf": 13655,
+      "pa": 11914,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": 28.91,
+      "rate": 0.4027777777777778,
+      "diff": 1741,
+      "avg_pf": 189.65277777777777,
+      "rank": 9,
+      "player_ids": [
+        "10"
+      ]
+    },
+    {
+      "idx": -1,
+      "id": "baseline",
+      "name": "baseline",
+      "members": [],
+      "participants": [
+        "baseline"
+      ],
+      "is_sparring": true,
+      "sparring_tier": "baseline",
+      "games": 72,
+      "w": 24,
+      "d": 0,
+      "l": 48,
+      "pts": 72,
+      "pf": 11361,
+      "pa": 17650,
+      "faults": 0,
+      "elo": 0.0,
+      "rate": 0.3333333333333333,
+      "diff": -6289,
+      "avg_pf": 157.79166666666666,
+      "rank": 10,
+      "player_ids": []
+    },
+    {
+      "idx": 7,
+      "id": "Step-5",
+      "name": "Step-5",
+      "members": [
+        "Step-5"
+      ],
+      "participants": [
+        "Step-5"
+      ],
+      "games": 72,
+      "w": 17,
+      "d": 0,
+      "l": 55,
+      "pts": 51,
+      "pf": 10071,
+      "pa": 21097,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": -146.15,
+      "rate": 0.2361111111111111,
+      "diff": -11026,
+      "avg_pf": 139.875,
+      "rank": 11,
+      "player_ids": [
+        "8"
+      ]
+    },
+    {
+      "idx": 1,
+      "id": "Deepseek",
+      "name": "Deepseek",
+      "members": [
+        "Deepseek"
+      ],
+      "participants": [
+        "Deepseek"
+      ],
+      "games": 72,
+      "w": 14,
+      "d": 0,
+      "l": 58,
+      "pts": 42,
+      "pf": 6834,
+      "pa": 19477,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": -178.8,
+      "rate": 0.19444444444444445,
+      "diff": -12643,
+      "avg_pf": 94.91666666666667,
+      "rank": 12,
+      "player_ids": [
+        "2"
+      ]
+    },
+    {
+      "idx": 4,
+      "id": "Qwen-4-Max",
+      "name": "Qwen-4-Max",
+      "members": [
+        "Qwen-4-Max"
+      ],
+      "participants": [
+        "Qwen-4-Max"
+      ],
+      "games": 72,
+      "w": 8,
+      "d": 0,
+      "l": 64,
+      "pts": 24,
+      "pf": 8965,
+      "pa": 23145,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": -236.33,
+      "rate": 0.1111111111111111,
+      "diff": -14180,
+      "avg_pf": 124.51388888888889,
+      "rank": 13,
+      "player_ids": [
+        "5"
+      ]
+    },
+    {
+      "idx": 3,
+      "id": "GLM-5.3",
+      "name": "GLM-5.3",
+      "members": [
+        "GLM-5.3"
+      ],
+      "participants": [
+        "GLM-5.3"
+      ],
+      "games": 72,
+      "w": 4,
+      "d": 0,
+      "l": 68,
+      "pts": 12,
+      "pf": 4237,
+      "pa": 23126,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": -292.19,
+      "rate": 0.05555555555555555,
+      "diff": -18889,
+      "avg_pf": 58.84722222222222,
+      "rank": 14,
+      "player_ids": [
+        "4"
+      ]
+    },
+    {
+      "idx": 8,
+      "id": "豆包",
+      "name": "豆包",
+      "members": [
+        "豆包"
+      ],
+      "participants": [
+        "豆包"
+      ],
+      "games": 72,
+      "w": 0,
+      "d": 0,
+      "l": 72,
+      "pts": 0,
+      "pf": 3674,
+      "pa": 27255,
+      "faults": 0,
+      "is_sparring": false,
+      "elo": -350.67,
+      "rate": 0.0,
+      "diff": -23581,
+      "avg_pf": 51.02777777777778,
+      "rank": 15,
+      "player_ids": [
+        "9"
+      ]
+    }
+  ],
+  "sparring_table": [
+    {
+      "idx": -1,
+      "id": "strong_sparring",
+      "name": "strong_sparring",
+      "members": [],
+      "participants": [
+        "strong_balanced",
+        "strong_melee",
+        "strong_ranged",
+        "strong_sniper"
+      ],
+      "is_sparring": true,
+      "sparring_tier": "strong_sparring",
+      "games": 288,
+      "w": 202,
+      "d": 4,
+      "l": 82,
+      "pts": 610,
+      "pf": 59844,
+      "pa": 34433,
+      "faults": 0,
+      "elo": 285.87,
+      "rate": 0.7060185185185185,
+      "diff": 25411,
+      "avg_pf": 207.79166666666666,
+      "rank": 4,
+      "player_ids": []
+    },
+    {
+      "idx": -1,
+      "id": "mid_sparring",
+      "name": "mid_sparring",
+      "members": [],
+      "participants": [
+        "mid_balanced",
+        "mid_extreme_top"
+      ],
+      "is_sparring": true,
+      "sparring_tier": "mid_sparring",
+      "games": 144,
+      "w": 66,
+      "d": 0,
+      "l": 78,
+      "pts": 198,
+      "pf": 28218,
+      "pa": 24954,
+      "faults": 0,
+      "elo": 68.44,
+      "rate": 0.4583333333333333,
+      "diff": 3264,
+      "avg_pf": 195.95833333333334,
+      "rank": 7,
+      "player_ids": []
+    },
+    {
+      "idx": -1,
+      "id": "baseline",
+      "name": "baseline",
+      "members": [],
+      "participants": [
+        "baseline"
+      ],
+      "is_sparring": true,
+      "sparring_tier": "baseline",
+      "games": 72,
+      "w": 24,
+      "d": 0,
+      "l": 48,
+      "pts": 72,
+      "pf": 11361,
+      "pa": 17650,
+      "faults": 0,
+      "elo": 0.0,
+      "rate": 0.3333333333333333,
+      "diff": -6289,
+      "avg_pf": 157.79166666666666,
+      "rank": 10,
+      "player_ids": []
+    }
+  ],
+  "matches": [
+    {
+      "gid": 0,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Deepseek",
+      "scoreA": 440,
+      "scoreB": 120,
+      "replay": "g0.txt",
+      "calibration": false
+    },
+    {
+      "gid": 1,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Deepseek",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 27,
+      "scoreB": 526,
+      "replay": "g1.txt",
+      "calibration": false
+    },
+    {
+      "gid": 2,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Deepseek",
+      "scoreA": 471,
+      "scoreB": 106,
+      "replay": "g2.txt",
+      "calibration": false
+    },
+    {
+      "gid": 3,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Deepseek",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 58,
+      "scoreB": 460,
+      "replay": "g3.txt",
+      "calibration": false
+    },
+    {
+      "gid": 4,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 271,
+      "scoreB": 144,
+      "replay": "g4.txt",
+      "calibration": false
+    },
+    {
+      "gid": 5,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 205,
+      "scoreB": 217,
+      "replay": "g5.txt",
+      "calibration": false
+    },
+    {
+      "gid": 6,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 310,
+      "scoreB": 119,
+      "replay": "g6.txt",
+      "calibration": false
+    },
+    {
+      "gid": 7,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 219,
+      "scoreB": 209,
+      "replay": "g7.txt",
+      "calibration": false
+    },
+    {
+      "gid": 8,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "GLM-5.3",
+      "scoreA": 499,
+      "scoreB": 1,
+      "replay": "g8.txt",
+      "calibration": false
+    },
+    {
+      "gid": 9,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GLM-5.3",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 1,
+      "scoreB": 476,
+      "replay": "g9.txt",
+      "calibration": false
+    },
+    {
+      "gid": 10,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "GLM-5.3",
+      "scoreA": 520,
+      "scoreB": 0,
+      "replay": "g10.txt",
+      "calibration": false
+    },
+    {
+      "gid": 11,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GLM-5.3",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 0,
+      "scoreB": 508,
+      "replay": "g11.txt",
+      "calibration": false
+    },
+    {
+      "gid": 12,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 379,
+      "scoreB": 155,
+      "replay": "g12.txt",
+      "calibration": false
+    },
+    {
+      "gid": 13,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 141,
+      "scoreB": 437,
+      "replay": "g13.txt",
+      "calibration": false
+    },
+    {
+      "gid": 14,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 517,
+      "scoreB": 75,
+      "replay": "g14.txt",
+      "calibration": false
+    },
+    {
+      "gid": 15,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 129,
+      "scoreB": 426,
+      "replay": "g15.txt",
+      "calibration": false
+    },
+    {
+      "gid": 16,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 78,
+      "scoreB": 287,
+      "replay": "g16.txt",
+      "calibration": false
+    },
+    {
+      "gid": 17,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 271,
+      "scoreB": 85,
+      "replay": "g17.txt",
+      "calibration": false
+    },
+    {
+      "gid": 18,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 78,
+      "scoreB": 258,
+      "replay": "g18.txt",
+      "calibration": false
+    },
+    {
+      "gid": 19,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 281,
+      "scoreB": 148,
+      "replay": "g19.txt",
+      "calibration": false
+    },
+    {
+      "gid": 20,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 188,
+      "scoreB": 218,
+      "replay": "g20.txt",
+      "calibration": false
+    },
+    {
+      "gid": 21,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 216,
+      "scoreB": 85,
+      "replay": "g21.txt",
+      "calibration": false
+    },
+    {
+      "gid": 22,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 182,
+      "scoreB": 186,
+      "replay": "g22.txt",
+      "calibration": false
+    },
+    {
+      "gid": 23,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 180,
+      "scoreB": 208,
+      "replay": "g23.txt",
+      "calibration": false
+    },
+    {
+      "gid": 24,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Step-5",
+      "scoreA": 469,
+      "scoreB": 101,
+      "replay": "g24.txt",
+      "calibration": false
+    },
+    {
+      "gid": 25,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Step-5",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 92,
+      "scoreB": 498,
+      "replay": "g25.txt",
+      "calibration": false
+    },
+    {
+      "gid": 26,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Step-5",
+      "scoreA": 480,
+      "scoreB": 49,
+      "replay": "g26.txt",
+      "calibration": false
+    },
+    {
+      "gid": 27,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Step-5",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 51,
+      "scoreB": 488,
+      "replay": "g27.txt",
+      "calibration": false
+    },
+    {
+      "gid": 28,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "豆包",
+      "scoreA": 504,
+      "scoreB": 1,
+      "replay": "g28.txt",
+      "calibration": false
+    },
+    {
+      "gid": 29,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 24,
+      "scoreB": 546,
+      "replay": "g29.txt",
+      "calibration": false
+    },
+    {
+      "gid": 30,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "豆包",
+      "scoreA": 526,
+      "scoreB": 26,
+      "replay": "g30.txt",
+      "calibration": false
+    },
+    {
+      "gid": 31,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 1,
+      "scoreB": 526,
+      "replay": "g31.txt",
+      "calibration": false
+    },
+    {
+      "gid": 32,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 214,
+      "scoreB": 203,
+      "replay": "g32.txt",
+      "calibration": false
+    },
+    {
+      "gid": 33,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 192,
+      "scoreB": 241,
+      "replay": "g33.txt",
+      "calibration": false
+    },
+    {
+      "gid": 34,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 241,
+      "scoreB": 217,
+      "replay": "g34.txt",
+      "calibration": false
+    },
+    {
+      "gid": 35,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 129,
+      "scoreB": 336,
+      "replay": "g35.txt",
+      "calibration": false
+    },
+    {
+      "gid": 36,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 4,
+      "scoreB": 402,
+      "replay": "g36.txt",
+      "calibration": false
+    },
+    {
+      "gid": 37,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 355,
+      "scoreB": 12,
+      "replay": "g37.txt",
+      "calibration": false
+    },
+    {
+      "gid": 38,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 4,
+      "scoreB": 419,
+      "replay": "g38.txt",
+      "calibration": false
+    },
+    {
+      "gid": 39,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 312,
+      "scoreB": 38,
+      "replay": "g39.txt",
+      "calibration": false
+    },
+    {
+      "gid": 40,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 288,
+      "scoreB": 219,
+      "replay": "g40.txt",
+      "calibration": false
+    },
+    {
+      "gid": 41,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 227,
+      "scoreB": 268,
+      "replay": "g41.txt",
+      "calibration": false
+    },
+    {
+      "gid": 42,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 220,
+      "scoreB": 251,
+      "replay": "g42.txt",
+      "calibration": false
+    },
+    {
+      "gid": 43,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 229,
+      "scoreB": 257,
+      "replay": "g43.txt",
+      "calibration": false
+    },
+    {
+      "gid": 44,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 102,
+      "scoreB": 180,
+      "replay": "g44.txt",
+      "calibration": false
+    },
+    {
+      "gid": 45,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Deepseek",
+      "scoreA": 296,
+      "scoreB": 96,
+      "replay": "g45.txt",
+      "calibration": false
+    },
+    {
+      "gid": 46,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 178,
+      "scoreB": 257,
+      "replay": "g46.txt",
+      "calibration": false
+    },
+    {
+      "gid": 47,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Deepseek",
+      "scoreA": 304,
+      "scoreB": 114,
+      "replay": "g47.txt",
+      "calibration": false
+    },
+    {
+      "gid": 48,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "GLM-5.3",
+      "scoreA": 180,
+      "scoreB": 50,
+      "replay": "g48.txt",
+      "calibration": false
+    },
+    {
+      "gid": 49,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GLM-5.3",
+      "teamB": "Deepseek",
+      "scoreA": 66,
+      "scoreB": 198,
+      "replay": "g49.txt",
+      "calibration": false
+    },
+    {
+      "gid": 50,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "GLM-5.3",
+      "scoreA": 177,
+      "scoreB": 146,
+      "replay": "g50.txt",
+      "calibration": false
+    },
+    {
+      "gid": 51,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GLM-5.3",
+      "teamB": "Deepseek",
+      "scoreA": 143,
+      "scoreB": 188,
+      "replay": "g51.txt",
+      "calibration": false
+    },
+    {
+      "gid": 52,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 266,
+      "scoreB": 144,
+      "replay": "g52.txt",
+      "calibration": false
+    },
+    {
+      "gid": 53,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Deepseek",
+      "scoreA": 181,
+      "scoreB": 246,
+      "replay": "g53.txt",
+      "calibration": false
+    },
+    {
+      "gid": 54,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 256,
+      "scoreB": 175,
+      "replay": "g54.txt",
+      "calibration": false
+    },
+    {
+      "gid": 55,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Deepseek",
+      "scoreA": 167,
+      "scoreB": 232,
+      "replay": "g55.txt",
+      "calibration": false
+    },
+    {
+      "gid": 56,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 6,
+      "scoreB": 255,
+      "replay": "g56.txt",
+      "calibration": false
+    },
+    {
+      "gid": 57,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Deepseek",
+      "scoreA": 311,
+      "scoreB": 5,
+      "replay": "g57.txt",
+      "calibration": false
+    },
+    {
+      "gid": 58,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 0,
+      "scoreB": 279,
+      "replay": "g58.txt",
+      "calibration": false
+    },
+    {
+      "gid": 59,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Deepseek",
+      "scoreA": 318,
+      "scoreB": 6,
+      "replay": "g59.txt",
+      "calibration": false
+    },
+    {
+      "gid": 60,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 148,
+      "scoreB": 341,
+      "replay": "g60.txt",
+      "calibration": false
+    },
+    {
+      "gid": 61,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Deepseek",
+      "scoreA": 419,
+      "scoreB": 27,
+      "replay": "g61.txt",
+      "calibration": false
+    },
+    {
+      "gid": 62,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 31,
+      "scoreB": 514,
+      "replay": "g62.txt",
+      "calibration": false
+    },
+    {
+      "gid": 63,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Deepseek",
+      "scoreA": 416,
+      "scoreB": 80,
+      "replay": "g63.txt",
+      "calibration": false
+    },
+    {
+      "gid": 64,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "Step-5",
+      "scoreA": 171,
+      "scoreB": 239,
+      "replay": "g64.txt",
+      "calibration": false
+    },
+    {
+      "gid": 65,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Step-5",
+      "teamB": "Deepseek",
+      "scoreA": 144,
+      "scoreB": 236,
+      "replay": "g65.txt",
+      "calibration": false
+    },
+    {
+      "gid": 66,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "Step-5",
+      "scoreA": 146,
+      "scoreB": 273,
+      "replay": "g66.txt",
+      "calibration": false
+    },
+    {
+      "gid": 67,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Step-5",
+      "teamB": "Deepseek",
+      "scoreA": 254,
+      "scoreB": 124,
+      "replay": "g67.txt",
+      "calibration": false
+    },
+    {
+      "gid": 68,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "豆包",
+      "scoreA": 250,
+      "scoreB": 125,
+      "replay": "g68.txt",
+      "calibration": false
+    },
+    {
+      "gid": 69,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "Deepseek",
+      "scoreA": 168,
+      "scoreB": 240,
+      "replay": "g69.txt",
+      "calibration": false
+    },
+    {
+      "gid": 70,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "豆包",
+      "scoreA": 281,
+      "scoreB": 169,
+      "replay": "g70.txt",
+      "calibration": false
+    },
+    {
+      "gid": 71,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "Deepseek",
+      "scoreA": 166,
+      "scoreB": 251,
+      "replay": "g71.txt",
+      "calibration": false
+    },
+    {
+      "gid": 72,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 82,
+      "scoreB": 244,
+      "replay": "g72.txt",
+      "calibration": false
+    },
+    {
+      "gid": 73,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Deepseek",
+      "scoreA": 198,
+      "scoreB": 66,
+      "replay": "g73.txt",
+      "calibration": false
+    },
+    {
+      "gid": 74,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 32,
+      "scoreB": 211,
+      "replay": "g74.txt",
+      "calibration": false
+    },
+    {
+      "gid": 75,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Deepseek",
+      "scoreA": 181,
+      "scoreB": 63,
+      "replay": "g75.txt",
+      "calibration": false
+    },
+    {
+      "gid": 76,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 29,
+      "scoreB": 385,
+      "replay": "g76.txt",
+      "calibration": false
+    },
+    {
+      "gid": 77,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Deepseek",
+      "scoreA": 492,
+      "scoreB": 2,
+      "replay": "g77.txt",
+      "calibration": false
+    },
+    {
+      "gid": 78,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 1,
+      "scoreB": 413,
+      "replay": "g78.txt",
+      "calibration": false
+    },
+    {
+      "gid": 79,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Deepseek",
+      "scoreA": 445,
+      "scoreB": 1,
+      "replay": "g79.txt",
+      "calibration": false
+    },
+    {
+      "gid": 80,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 102,
+      "scoreB": 326,
+      "replay": "g80.txt",
+      "calibration": false
+    },
+    {
+      "gid": 81,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Deepseek",
+      "scoreA": 272,
+      "scoreB": 32,
+      "replay": "g81.txt",
+      "calibration": false
+    },
+    {
+      "gid": 82,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Deepseek",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 121,
+      "scoreB": 328,
+      "replay": "g82.txt",
+      "calibration": false
+    },
+    {
+      "gid": 83,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Deepseek",
+      "scoreA": 320,
+      "scoreB": 50,
+      "replay": "g83.txt",
+      "calibration": false
+    },
+    {
+      "gid": 84,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GLM-5.3",
+      "scoreA": 343,
+      "scoreB": 78,
+      "replay": "g84.txt",
+      "calibration": false
+    },
+    {
+      "gid": 85,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GLM-5.3",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 136,
+      "scoreB": 253,
+      "replay": "g85.txt",
+      "calibration": false
+    },
+    {
+      "gid": 86,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GLM-5.3",
+      "scoreA": 248,
+      "scoreB": 115,
+      "replay": "g86.txt",
+      "calibration": false
+    },
+    {
+      "gid": 87,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GLM-5.3",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 47,
+      "scoreB": 297,
+      "replay": "g87.txt",
+      "calibration": false
+    },
+    {
+      "gid": 88,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 406,
+      "scoreB": 1,
+      "replay": "g88.txt",
+      "calibration": false
+    },
+    {
+      "gid": 89,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 91,
+      "scoreB": 334,
+      "replay": "g89.txt",
+      "calibration": false
+    },
+    {
+      "gid": 90,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 388,
+      "scoreB": 53,
+      "replay": "g90.txt",
+      "calibration": false
+    },
+    {
+      "gid": 91,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 85,
+      "scoreB": 366,
+      "replay": "g91.txt",
+      "calibration": false
+    },
+    {
+      "gid": 92,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 104,
+      "scoreB": 159,
+      "replay": "g92.txt",
+      "calibration": false
+    },
+    {
+      "gid": 93,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 125,
+      "scoreB": 133,
+      "replay": "g93.txt",
+      "calibration": false
+    },
+    {
+      "gid": 94,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 153,
+      "scoreB": 183,
+      "replay": "g94.txt",
+      "calibration": false
+    },
+    {
+      "gid": 95,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 188,
+      "scoreB": 126,
+      "replay": "g95.txt",
+      "calibration": false
+    },
+    {
+      "gid": 96,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 195,
+      "scoreB": 174,
+      "replay": "g96.txt",
+      "calibration": false
+    },
+    {
+      "gid": 97,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 252,
+      "scoreB": 150,
+      "replay": "g97.txt",
+      "calibration": false
+    },
+    {
+      "gid": 98,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 262,
+      "scoreB": 154,
+      "replay": "g98.txt",
+      "calibration": false
+    },
+    {
+      "gid": 99,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 236,
+      "scoreB": 186,
+      "replay": "g99.txt",
+      "calibration": false
+    },
+    {
+      "gid": 100,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Step-5",
+      "scoreA": 334,
+      "scoreB": 119,
+      "replay": "g100.txt",
+      "calibration": false
+    },
+    {
+      "gid": 101,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Step-5",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 113,
+      "scoreB": 311,
+      "replay": "g101.txt",
+      "calibration": false
+    },
+    {
+      "gid": 102,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Step-5",
+      "scoreA": 321,
+      "scoreB": 104,
+      "replay": "g102.txt",
+      "calibration": false
+    },
+    {
+      "gid": 103,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Step-5",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 175,
+      "scoreB": 227,
+      "replay": "g103.txt",
+      "calibration": false
+    },
+    {
+      "gid": 104,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "豆包",
+      "scoreA": 413,
+      "scoreB": 119,
+      "replay": "g104.txt",
+      "calibration": false
+    },
+    {
+      "gid": 105,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 75,
+      "scoreB": 411,
+      "replay": "g105.txt",
+      "calibration": false
+    },
+    {
+      "gid": 106,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "豆包",
+      "scoreA": 321,
+      "scoreB": 85,
+      "replay": "g106.txt",
+      "calibration": false
+    },
+    {
+      "gid": 107,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 69,
+      "scoreB": 416,
+      "replay": "g107.txt",
+      "calibration": false
+    },
+    {
+      "gid": 108,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 221,
+      "scoreB": 158,
+      "replay": "g108.txt",
+      "calibration": false
+    },
+    {
+      "gid": 109,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 57,
+      "scoreB": 297,
+      "replay": "g109.txt",
+      "calibration": false
+    },
+    {
+      "gid": 110,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 226,
+      "scoreB": 95,
+      "replay": "g110.txt",
+      "calibration": false
+    },
+    {
+      "gid": 111,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 98,
+      "scoreB": 215,
+      "replay": "g111.txt",
+      "calibration": false
+    },
+    {
+      "gid": 112,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 84,
+      "scoreB": 354,
+      "replay": "g112.txt",
+      "calibration": false
+    },
+    {
+      "gid": 113,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 296,
+      "scoreB": 129,
+      "replay": "g113.txt",
+      "calibration": false
+    },
+    {
+      "gid": 114,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 132,
+      "scoreB": 343,
+      "replay": "g114.txt",
+      "calibration": false
+    },
+    {
+      "gid": 115,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 350,
+      "scoreB": 82,
+      "replay": "g115.txt",
+      "calibration": false
+    },
+    {
+      "gid": 116,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 265,
+      "scoreB": 57,
+      "replay": "g116.txt",
+      "calibration": false
+    },
+    {
+      "gid": 117,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 0,
+      "scoreB": 317,
+      "replay": "g117.txt",
+      "calibration": false
+    },
+    {
+      "gid": 118,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 251,
+      "scoreB": 186,
+      "replay": "g118.txt",
+      "calibration": false
+    },
+    {
+      "gid": 119,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 114,
+      "scoreB": 242,
+      "replay": "g119.txt",
+      "calibration": false
+    },
+    {
+      "gid": 120,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 91,
+      "scoreB": 252,
+      "replay": "g120.txt",
+      "calibration": false
+    },
+    {
+      "gid": 121,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GLM-5.3",
+      "scoreA": 289,
+      "scoreB": 134,
+      "replay": "g121.txt",
+      "calibration": false
+    },
+    {
+      "gid": 122,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 152,
+      "scoreB": 272,
+      "replay": "g122.txt",
+      "calibration": false
+    },
+    {
+      "gid": 123,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GLM-5.3",
+      "scoreA": 255,
+      "scoreB": 118,
+      "replay": "g123.txt",
+      "calibration": false
+    },
+    {
+      "gid": 124,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 7,
+      "scoreB": 270,
+      "replay": "g124.txt",
+      "calibration": false
+    },
+    {
+      "gid": 125,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GLM-5.3",
+      "scoreA": 315,
+      "scoreB": 2,
+      "replay": "g125.txt",
+      "calibration": false
+    },
+    {
+      "gid": 126,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 48,
+      "scoreB": 300,
+      "replay": "g126.txt",
+      "calibration": false
+    },
+    {
+      "gid": 127,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GLM-5.3",
+      "scoreA": 293,
+      "scoreB": 7,
+      "replay": "g127.txt",
+      "calibration": false
+    },
+    {
+      "gid": 128,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 33,
+      "scoreB": 402,
+      "replay": "g128.txt",
+      "calibration": false
+    },
+    {
+      "gid": 129,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "GLM-5.3",
+      "scoreA": 395,
+      "scoreB": 30,
+      "replay": "g129.txt",
+      "calibration": false
+    },
+    {
+      "gid": 130,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 0,
+      "scoreB": 415,
+      "replay": "g130.txt",
+      "calibration": false
+    },
+    {
+      "gid": 131,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "GLM-5.3",
+      "scoreA": 378,
+      "scoreB": 59,
+      "replay": "g131.txt",
+      "calibration": false
+    },
+    {
+      "gid": 132,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "Step-5",
+      "scoreA": 110,
+      "scoreB": 261,
+      "replay": "g132.txt",
+      "calibration": false
+    },
+    {
+      "gid": 133,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Step-5",
+      "teamB": "GLM-5.3",
+      "scoreA": 297,
+      "scoreB": 41,
+      "replay": "g133.txt",
+      "calibration": false
+    },
+    {
+      "gid": 134,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "Step-5",
+      "scoreA": 111,
+      "scoreB": 295,
+      "replay": "g134.txt",
+      "calibration": false
+    },
+    {
+      "gid": 135,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Step-5",
+      "teamB": "GLM-5.3",
+      "scoreA": 326,
+      "scoreB": 114,
+      "replay": "g135.txt",
+      "calibration": false
+    },
+    {
+      "gid": 136,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "豆包",
+      "scoreA": 261,
+      "scoreB": 78,
+      "replay": "g136.txt",
+      "calibration": false
+    },
+    {
+      "gid": 137,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "GLM-5.3",
+      "scoreA": 162,
+      "scoreB": 227,
+      "replay": "g137.txt",
+      "calibration": false
+    },
+    {
+      "gid": 138,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "豆包",
+      "scoreA": 253,
+      "scoreB": 122,
+      "replay": "g138.txt",
+      "calibration": false
+    },
+    {
+      "gid": 139,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "GLM-5.3",
+      "scoreA": 111,
+      "scoreB": 254,
+      "replay": "g139.txt",
+      "calibration": false
+    },
+    {
+      "gid": 140,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 111,
+      "scoreB": 331,
+      "replay": "g140.txt",
+      "calibration": false
+    },
+    {
+      "gid": 141,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GLM-5.3",
+      "scoreA": 342,
+      "scoreB": 87,
+      "replay": "g141.txt",
+      "calibration": false
+    },
+    {
+      "gid": 142,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 1,
+      "scoreB": 388,
+      "replay": "g142.txt",
+      "calibration": false
+    },
+    {
+      "gid": 143,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GLM-5.3",
+      "scoreA": 362,
+      "scoreB": 66,
+      "replay": "g143.txt",
+      "calibration": false
+    },
+    {
+      "gid": 144,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 0,
+      "scoreB": 433,
+      "replay": "g144.txt",
+      "calibration": false
+    },
+    {
+      "gid": 145,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "GLM-5.3",
+      "scoreA": 466,
+      "scoreB": 0,
+      "replay": "g145.txt",
+      "calibration": false
+    },
+    {
+      "gid": 146,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 3,
+      "scoreB": 451,
+      "replay": "g146.txt",
+      "calibration": false
+    },
+    {
+      "gid": 147,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "GLM-5.3",
+      "scoreA": 484,
+      "scoreB": 0,
+      "replay": "g147.txt",
+      "calibration": false
+    },
+    {
+      "gid": 148,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 31,
+      "scoreB": 383,
+      "replay": "g148.txt",
+      "calibration": false
+    },
+    {
+      "gid": 149,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GLM-5.3",
+      "scoreA": 363,
+      "scoreB": 61,
+      "replay": "g149.txt",
+      "calibration": false
+    },
+    {
+      "gid": 150,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GLM-5.3",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 2,
+      "scoreB": 414,
+      "replay": "g150.txt",
+      "calibration": false
+    },
+    {
+      "gid": 151,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GLM-5.3",
+      "scoreA": 345,
+      "scoreB": 25,
+      "replay": "g151.txt",
+      "calibration": false
+    },
+    {
+      "gid": 152,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 86,
+      "scoreB": 380,
+      "replay": "g152.txt",
+      "calibration": false
+    },
+    {
+      "gid": 153,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 368,
+      "scoreB": 99,
+      "replay": "g153.txt",
+      "calibration": false
+    },
+    {
+      "gid": 154,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 0,
+      "scoreB": 393,
+      "replay": "g154.txt",
+      "calibration": false
+    },
+    {
+      "gid": 155,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 382,
+      "scoreB": 72,
+      "replay": "g155.txt",
+      "calibration": false
+    },
+    {
+      "gid": 156,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 25,
+      "scoreB": 469,
+      "replay": "g156.txt",
+      "calibration": false
+    },
+    {
+      "gid": 157,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 462,
+      "scoreB": 25,
+      "replay": "g157.txt",
+      "calibration": false
+    },
+    {
+      "gid": 158,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 28,
+      "scoreB": 485,
+      "replay": "g158.txt",
+      "calibration": false
+    },
+    {
+      "gid": 159,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 498,
+      "scoreB": 25,
+      "replay": "g159.txt",
+      "calibration": false
+    },
+    {
+      "gid": 160,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Step-5",
+      "scoreA": 188,
+      "scoreB": 223,
+      "replay": "g160.txt",
+      "calibration": false
+    },
+    {
+      "gid": 161,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Step-5",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 259,
+      "scoreB": 220,
+      "replay": "g161.txt",
+      "calibration": false
+    },
+    {
+      "gid": 162,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Step-5",
+      "scoreA": 209,
+      "scoreB": 253,
+      "replay": "g162.txt",
+      "calibration": false
+    },
+    {
+      "gid": 163,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Step-5",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 254,
+      "scoreB": 221,
+      "replay": "g163.txt",
+      "calibration": false
+    },
+    {
+      "gid": 164,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "豆包",
+      "scoreA": 244,
+      "scoreB": 199,
+      "replay": "g164.txt",
+      "calibration": false
+    },
+    {
+      "gid": 165,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 154,
+      "scoreB": 317,
+      "replay": "g165.txt",
+      "calibration": false
+    },
+    {
+      "gid": 166,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Qwen-4-Max",
+      "teamB": "豆包",
+      "scoreA": 324,
+      "scoreB": 145,
+      "replay": "g166.txt",
+      "calibration": false
+    },
+    {
+      "gid": 167,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 86,
+      "scoreB": 363,
+      "replay": "g167.txt",
+      "calibration": false
+    },
+    {
+      "gid": 168,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 73,
+      "scoreB": 312,
+      "replay": "g168.txt",
+      "calibration": false
+    },
+    {
+      "gid": 169,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 353,
+      "scoreB": 80,
+      "replay": "g169.txt",
+      "calibration": false
+    },
+    {
+      "gid": 170,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 108,
+      "scoreB": 364,
+      "replay": "g170.txt",
+      "calibration": false
+    },
+    {
+      "gid": 171,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 311,
+      "scoreB": 118,
+      "replay": "g171.txt",
+      "calibration": false
+    },
+    {
+      "gid": 172,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 102,
+      "scoreB": 477,
+      "replay": "g172.txt",
+      "calibration": false
+    },
+    {
+      "gid": 173,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 491,
+      "scoreB": 56,
+      "replay": "g173.txt",
+      "calibration": false
+    },
+    {
+      "gid": 174,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Qwen-4-Max",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 67,
+      "scoreB": 393,
+      "replay": "g174.txt",
+      "calibration": false
+    },
+    {
+      "gid": 175,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 501,
+      "scoreB": 64,
+      "replay": "g175.txt",
+      "calibration": false
+    },
+    {
+      "gid": 176,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 174,
+      "scoreB": 283,
+      "replay": "g176.txt",
+      "calibration": false
+    },
+    {
+      "gid": 177,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 297,
+      "scoreB": 167,
+      "replay": "g177.txt",
+      "calibration": false
+    },
+    {
+      "gid": 178,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Qwen-4-Max",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 161,
+      "scoreB": 296,
+      "replay": "g178.txt",
+      "calibration": false
+    },
+    {
+      "gid": 179,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 326,
+      "scoreB": 84,
+      "replay": "g179.txt",
+      "calibration": false
+    },
+    {
+      "gid": 180,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 180,
+      "scoreB": 158,
+      "replay": "g180.txt",
+      "calibration": false
+    },
+    {
+      "gid": 181,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 226,
+      "scoreB": 95,
+      "replay": "g181.txt",
+      "calibration": false
+    },
+    {
+      "gid": 182,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 61,
+      "scoreB": 269,
+      "replay": "g182.txt",
+      "calibration": false
+    },
+    {
+      "gid": 183,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 180,
+      "scoreB": 140,
+      "replay": "g183.txt",
+      "calibration": false
+    },
+    {
+      "gid": 184,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Step-5",
+      "scoreA": 341,
+      "scoreB": 9,
+      "replay": "g184.txt",
+      "calibration": false
+    },
+    {
+      "gid": 185,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Step-5",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 2,
+      "scoreB": 320,
+      "replay": "g185.txt",
+      "calibration": false
+    },
+    {
+      "gid": 186,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Step-5",
+      "scoreA": 362,
+      "scoreB": 23,
+      "replay": "g186.txt",
+      "calibration": false
+    },
+    {
+      "gid": 187,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Step-5",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 62,
+      "scoreB": 378,
+      "replay": "g187.txt",
+      "calibration": false
+    },
+    {
+      "gid": 188,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "豆包",
+      "scoreA": 409,
+      "scoreB": 3,
+      "replay": "g188.txt",
+      "calibration": false
+    },
+    {
+      "gid": 189,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 1,
+      "scoreB": 400,
+      "replay": "g189.txt",
+      "calibration": false
+    },
+    {
+      "gid": 190,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "豆包",
+      "scoreA": 373,
+      "scoreB": 1,
+      "replay": "g190.txt",
+      "calibration": false
+    },
+    {
+      "gid": 191,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 2,
+      "scoreB": 388,
+      "replay": "g191.txt",
+      "calibration": false
+    },
+    {
+      "gid": 192,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 247,
+      "scoreB": 33,
+      "replay": "g192.txt",
+      "calibration": false
+    },
+    {
+      "gid": 193,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 55,
+      "scoreB": 203,
+      "replay": "g193.txt",
+      "calibration": false
+    },
+    {
+      "gid": 194,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 177,
+      "scoreB": 29,
+      "replay": "g194.txt",
+      "calibration": false
+    },
+    {
+      "gid": 195,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 78,
+      "scoreB": 255,
+      "replay": "g195.txt",
+      "calibration": false
+    },
+    {
+      "gid": 196,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 72,
+      "scoreB": 219,
+      "replay": "g196.txt",
+      "calibration": false
+    },
+    {
+      "gid": 197,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 212,
+      "scoreB": 129,
+      "replay": "g197.txt",
+      "calibration": false
+    },
+    {
+      "gid": 198,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 145,
+      "scoreB": 222,
+      "replay": "g198.txt",
+      "calibration": false
+    },
+    {
+      "gid": 199,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 271,
+      "scoreB": 80,
+      "replay": "g199.txt",
+      "calibration": false
+    },
+    {
+      "gid": 200,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 237,
+      "scoreB": 58,
+      "replay": "g200.txt",
+      "calibration": false
+    },
+    {
+      "gid": 201,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 64,
+      "scoreB": 216,
+      "replay": "g201.txt",
+      "calibration": false
+    },
+    {
+      "gid": 202,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 248,
+      "scoreB": 16,
+      "replay": "g202.txt",
+      "calibration": false
+    },
+    {
+      "gid": 203,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 40,
+      "scoreB": 209,
+      "replay": "g203.txt",
+      "calibration": false
+    },
+    {
+      "gid": 204,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Step-5",
+      "scoreA": 396,
+      "scoreB": 56,
+      "replay": "g204.txt",
+      "calibration": false
+    },
+    {
+      "gid": 205,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Step-5",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 57,
+      "scoreB": 425,
+      "replay": "g205.txt",
+      "calibration": false
+    },
+    {
+      "gid": 206,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Step-5",
+      "scoreA": 447,
+      "scoreB": 107,
+      "replay": "g206.txt",
+      "calibration": false
+    },
+    {
+      "gid": 207,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Step-5",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 63,
+      "scoreB": 432,
+      "replay": "g207.txt",
+      "calibration": false
+    },
+    {
+      "gid": 208,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "豆包",
+      "scoreA": 470,
+      "scoreB": 28,
+      "replay": "g208.txt",
+      "calibration": false
+    },
+    {
+      "gid": 209,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 2,
+      "scoreB": 518,
+      "replay": "g209.txt",
+      "calibration": false
+    },
+    {
+      "gid": 210,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "豆包",
+      "scoreA": 459,
+      "scoreB": 28,
+      "replay": "g210.txt",
+      "calibration": false
+    },
+    {
+      "gid": 211,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 32,
+      "scoreB": 456,
+      "replay": "g211.txt",
+      "calibration": false
+    },
+    {
+      "gid": 212,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 187,
+      "scoreB": 145,
+      "replay": "g212.txt",
+      "calibration": false
+    },
+    {
+      "gid": 213,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 115,
+      "scoreB": 253,
+      "replay": "g213.txt",
+      "calibration": false
+    },
+    {
+      "gid": 214,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 216,
+      "scoreB": 122,
+      "replay": "g214.txt",
+      "calibration": false
+    },
+    {
+      "gid": 215,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 153,
+      "scoreB": 223,
+      "replay": "g215.txt",
+      "calibration": false
+    },
+    {
+      "gid": 216,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 137,
+      "scoreB": 287,
+      "replay": "g216.txt",
+      "calibration": false
+    },
+    {
+      "gid": 217,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 290,
+      "scoreB": 84,
+      "replay": "g217.txt",
+      "calibration": false
+    },
+    {
+      "gid": 218,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 80,
+      "scoreB": 288,
+      "replay": "g218.txt",
+      "calibration": false
+    },
+    {
+      "gid": 219,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 283,
+      "scoreB": 135,
+      "replay": "g219.txt",
+      "calibration": false
+    },
+    {
+      "gid": 220,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 244,
+      "scoreB": 170,
+      "replay": "g220.txt",
+      "calibration": false
+    },
+    {
+      "gid": 221,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 188,
+      "scoreB": 251,
+      "replay": "g221.txt",
+      "calibration": false
+    },
+    {
+      "gid": 222,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 235,
+      "scoreB": 138,
+      "replay": "g222.txt",
+      "calibration": false
+    },
+    {
+      "gid": 223,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 213,
+      "scoreB": 227,
+      "replay": "g223.txt",
+      "calibration": false
+    },
+    {
+      "gid": 224,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "豆包",
+      "scoreA": 341,
+      "scoreB": 72,
+      "replay": "g224.txt",
+      "calibration": false
+    },
+    {
+      "gid": 225,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "豆包",
+      "teamB": "Step-5",
+      "scoreA": 73,
+      "scoreB": 350,
+      "replay": "g225.txt",
+      "calibration": false
+    },
+    {
+      "gid": 226,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Step-5",
+      "teamB": "豆包",
+      "scoreA": 357,
+      "scoreB": 69,
+      "replay": "g226.txt",
+      "calibration": false
+    },
+    {
+      "gid": 227,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "豆包",
+      "teamB": "Step-5",
+      "scoreA": 92,
+      "scoreB": 389,
+      "replay": "g227.txt",
+      "calibration": false
+    },
+    {
+      "gid": 228,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 233,
+      "scoreB": 213,
+      "replay": "g228.txt",
+      "calibration": false
+    },
+    {
+      "gid": 229,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Step-5",
+      "scoreA": 333,
+      "scoreB": 171,
+      "replay": "g229.txt",
+      "calibration": false
+    },
+    {
+      "gid": 230,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Step-5",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 183,
+      "scoreB": 282,
+      "replay": "g230.txt",
+      "calibration": false
+    },
+    {
+      "gid": 231,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Step-5",
+      "scoreA": 285,
+      "scoreB": 159,
+      "replay": "g231.txt",
+      "calibration": false
+    },
+    {
+      "gid": 232,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 5,
+      "scoreB": 455,
+      "replay": "g232.txt",
+      "calibration": false
+    },
+    {
+      "gid": 233,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Step-5",
+      "scoreA": 396,
+      "scoreB": 40,
+      "replay": "g233.txt",
+      "calibration": false
+    },
+    {
+      "gid": 234,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Step-5",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 32,
+      "scoreB": 469,
+      "replay": "g234.txt",
+      "calibration": false
+    },
+    {
+      "gid": 235,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Step-5",
+      "scoreA": 460,
+      "scoreB": 4,
+      "replay": "g235.txt",
+      "calibration": false
+    },
+    {
+      "gid": 236,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 88,
+      "scoreB": 347,
+      "replay": "g236.txt",
+      "calibration": false
+    },
+    {
+      "gid": 237,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Step-5",
+      "scoreA": 300,
+      "scoreB": 172,
+      "replay": "g237.txt",
+      "calibration": false
+    },
+    {
+      "gid": 238,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Step-5",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 150,
+      "scoreB": 344,
+      "replay": "g238.txt",
+      "calibration": false
+    },
+    {
+      "gid": 239,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Step-5",
+      "scoreA": 286,
+      "scoreB": 190,
+      "replay": "g239.txt",
+      "calibration": false
+    },
+    {
+      "gid": 240,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 0,
+      "scoreB": 480,
+      "replay": "g240.txt",
+      "calibration": false
+    },
+    {
+      "gid": 241,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "豆包",
+      "scoreA": 348,
+      "scoreB": 58,
+      "replay": "g241.txt",
+      "calibration": false
+    },
+    {
+      "gid": 242,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "豆包",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 0,
+      "scoreB": 453,
+      "replay": "g242.txt",
+      "calibration": false
+    },
+    {
+      "gid": 243,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "豆包",
+      "scoreA": 435,
+      "scoreB": 55,
+      "replay": "g243.txt",
+      "calibration": false
+    },
+    {
+      "gid": 244,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 1,
+      "scoreB": 496,
+      "replay": "g244.txt",
+      "calibration": false
+    },
+    {
+      "gid": 245,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "豆包",
+      "scoreA": 489,
+      "scoreB": 6,
+      "replay": "g245.txt",
+      "calibration": false
+    },
+    {
+      "gid": 246,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "豆包",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 1,
+      "scoreB": 515,
+      "replay": "g246.txt",
+      "calibration": false
+    },
+    {
+      "gid": 247,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "豆包",
+      "scoreA": 457,
+      "scoreB": 29,
+      "replay": "g247.txt",
+      "calibration": false
+    },
+    {
+      "gid": 248,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 3,
+      "scoreB": 431,
+      "replay": "g248.txt",
+      "calibration": false
+    },
+    {
+      "gid": 249,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "豆包",
+      "scoreA": 423,
+      "scoreB": 29,
+      "replay": "g249.txt",
+      "calibration": false
+    },
+    {
+      "gid": 250,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "豆包",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 75,
+      "scoreB": 397,
+      "replay": "g250.txt",
+      "calibration": false
+    },
+    {
+      "gid": 251,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "豆包",
+      "scoreA": 431,
+      "scoreB": 28,
+      "replay": "g251.txt",
+      "calibration": false
+    },
+    {
+      "gid": 252,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 135,
+      "scoreB": 243,
+      "replay": "g252.txt",
+      "calibration": false
+    },
+    {
+      "gid": 253,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 246,
+      "scoreB": 126,
+      "replay": "g253.txt",
+      "calibration": false
+    },
+    {
+      "gid": 254,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 97,
+      "scoreB": 257,
+      "replay": "g254.txt",
+      "calibration": false
+    },
+    {
+      "gid": 255,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 202,
+      "scoreB": 127,
+      "replay": "g255.txt",
+      "calibration": false
+    },
+    {
+      "gid": 256,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 158,
+      "scoreB": 123,
+      "replay": "g256.txt",
+      "calibration": false
+    },
+    {
+      "gid": 257,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 125,
+      "scoreB": 222,
+      "replay": "g257.txt",
+      "calibration": false
+    },
+    {
+      "gid": 258,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 228,
+      "scoreB": 125,
+      "replay": "g258.txt",
+      "calibration": false
+    },
+    {
+      "gid": 259,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 81,
+      "scoreB": 298,
+      "replay": "g259.txt",
+      "calibration": false
+    },
+    {
+      "gid": 260,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 340,
+      "scoreB": 50,
+      "replay": "g260.txt",
+      "calibration": false
+    },
+    {
+      "gid": 261,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 39,
+      "scoreB": 335,
+      "replay": "g261.txt",
+      "calibration": false
+    },
+    {
+      "gid": 262,
+      "seed": 1003,
+      "round_idx": 2,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 374,
+      "scoreB": 35,
+      "replay": "g262.txt",
+      "calibration": false
+    },
+    {
+      "gid": 263,
+      "seed": 1004,
+      "round_idx": 3,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 31,
+      "scoreB": 343,
+      "replay": "g263.txt",
+      "calibration": false
+    }
+  ],
+  "sparring_replays_dir": "sparring_replays\\halftime",
+  "sparring_matches": [
+    {
+      "gid": 0,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "baseline",
+      "scoreA": 385,
+      "scoreB": 81,
+      "replay": "g0.txt"
+    },
+    {
+      "gid": 1,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 31,
+      "scoreB": 377,
+      "replay": "g1.txt"
+    },
+    {
+      "gid": 2,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "mid_balanced",
+      "scoreA": 249,
+      "scoreB": 201,
+      "replay": "g2.txt"
+    },
+    {
+      "gid": 3,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 168,
+      "scoreB": 163,
+      "replay": "g3.txt"
+    },
+    {
+      "gid": 4,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "mid_extreme_top",
+      "scoreA": 251,
+      "scoreB": 110,
+      "replay": "g4.txt"
+    },
+    {
+      "gid": 5,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 33,
+      "scoreB": 288,
+      "replay": "g5.txt"
+    },
+    {
+      "gid": 6,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "strong_balanced",
+      "scoreA": 185,
+      "scoreB": 173,
+      "replay": "g6.txt"
+    },
+    {
+      "gid": 7,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 170,
+      "scoreB": 234,
+      "replay": "g7.txt"
+    },
+    {
+      "gid": 8,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "strong_melee",
+      "scoreA": 207,
+      "scoreB": 226,
+      "replay": "g8.txt"
+    },
+    {
+      "gid": 9,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 258,
+      "scoreB": 201,
+      "replay": "g9.txt"
+    },
+    {
+      "gid": 10,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "strong_ranged",
+      "scoreA": 206,
+      "scoreB": 132,
+      "replay": "g10.txt"
+    },
+    {
+      "gid": 11,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 170,
+      "scoreB": 158,
+      "replay": "g11.txt"
+    },
+    {
+      "gid": 12,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.1-Terra",
+      "teamB": "strong_sniper",
+      "scoreA": 140,
+      "scoreB": 193,
+      "replay": "g12.txt"
+    },
+    {
+      "gid": 13,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "GPT-6.1-Terra",
+      "scoreA": 183,
+      "scoreB": 161,
+      "replay": "g13.txt"
+    },
+    {
+      "gid": 14,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "baseline",
+      "scoreA": 164,
+      "scoreB": 206,
+      "replay": "g14.txt"
+    },
+    {
+      "gid": 15,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "Deepseek",
+      "scoreA": 223,
+      "scoreB": 233,
+      "replay": "g15.txt"
+    },
+    {
+      "gid": 16,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "mid_balanced",
+      "scoreA": 68,
+      "scoreB": 264,
+      "replay": "g16.txt"
+    },
+    {
+      "gid": 17,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "Deepseek",
+      "scoreA": 247,
+      "scoreB": 9,
+      "replay": "g17.txt"
+    },
+    {
+      "gid": 18,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "mid_extreme_top",
+      "scoreA": 135,
+      "scoreB": 324,
+      "replay": "g18.txt"
+    },
+    {
+      "gid": 19,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "Deepseek",
+      "scoreA": 320,
+      "scoreB": 122,
+      "replay": "g19.txt"
+    },
+    {
+      "gid": 20,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "strong_balanced",
+      "scoreA": 9,
+      "scoreB": 314,
+      "replay": "g20.txt"
+    },
+    {
+      "gid": 21,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "Deepseek",
+      "scoreA": 268,
+      "scoreB": 12,
+      "replay": "g21.txt"
+    },
+    {
+      "gid": 22,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "strong_melee",
+      "scoreA": 47,
+      "scoreB": 130,
+      "replay": "g22.txt"
+    },
+    {
+      "gid": 23,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "Deepseek",
+      "scoreA": 210,
+      "scoreB": 75,
+      "replay": "g23.txt"
+    },
+    {
+      "gid": 24,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "strong_ranged",
+      "scoreA": 6,
+      "scoreB": 252,
+      "replay": "g24.txt"
+    },
+    {
+      "gid": 25,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "Deepseek",
+      "scoreA": 270,
+      "scoreB": 6,
+      "replay": "g25.txt"
+    },
+    {
+      "gid": 26,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Deepseek",
+      "teamB": "strong_sniper",
+      "scoreA": 15,
+      "scoreB": 286,
+      "replay": "g26.txt"
+    },
+    {
+      "gid": 27,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "Deepseek",
+      "scoreA": 284,
+      "scoreB": 12,
+      "replay": "g27.txt"
+    },
+    {
+      "gid": 28,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "baseline",
+      "scoreA": 322,
+      "scoreB": 134,
+      "replay": "g28.txt"
+    },
+    {
+      "gid": 29,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 157,
+      "scoreB": 318,
+      "replay": "g29.txt"
+    },
+    {
+      "gid": 30,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "mid_balanced",
+      "scoreA": 173,
+      "scoreB": 147,
+      "replay": "g30.txt"
+    },
+    {
+      "gid": 31,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 142,
+      "scoreB": 234,
+      "replay": "g31.txt"
+    },
+    {
+      "gid": 32,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "mid_extreme_top",
+      "scoreA": 201,
+      "scoreB": 212,
+      "replay": "g32.txt"
+    },
+    {
+      "gid": 33,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 221,
+      "scoreB": 190,
+      "replay": "g33.txt"
+    },
+    {
+      "gid": 34,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "strong_balanced",
+      "scoreA": 183,
+      "scoreB": 156,
+      "replay": "g34.txt"
+    },
+    {
+      "gid": 35,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 65,
+      "scoreB": 209,
+      "replay": "g35.txt"
+    },
+    {
+      "gid": 36,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "strong_melee",
+      "scoreA": 220,
+      "scoreB": 169,
+      "replay": "g36.txt"
+    },
+    {
+      "gid": 37,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 206,
+      "scoreB": 177,
+      "replay": "g37.txt"
+    },
+    {
+      "gid": 38,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "strong_ranged",
+      "scoreA": 151,
+      "scoreB": 147,
+      "replay": "g38.txt"
+    },
+    {
+      "gid": 39,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 166,
+      "scoreB": 153,
+      "replay": "g39.txt"
+    },
+    {
+      "gid": 40,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Hydrogen",
+      "teamB": "strong_sniper",
+      "scoreA": 145,
+      "scoreB": 140,
+      "replay": "g40.txt"
+    },
+    {
+      "gid": 41,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "Gemini-4-Hydrogen",
+      "scoreA": 158,
+      "scoreB": 130,
+      "replay": "g41.txt"
+    },
+    {
+      "gid": 42,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "baseline",
+      "scoreA": 118,
+      "scoreB": 321,
+      "replay": "g42.txt"
+    },
+    {
+      "gid": 43,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "GLM-5.3",
+      "scoreA": 258,
+      "scoreB": 53,
+      "replay": "g43.txt"
+    },
+    {
+      "gid": 44,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "mid_balanced",
+      "scoreA": 5,
+      "scoreB": 319,
+      "replay": "g44.txt"
+    },
+    {
+      "gid": 45,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "GLM-5.3",
+      "scoreA": 330,
+      "scoreB": 36,
+      "replay": "g45.txt"
+    },
+    {
+      "gid": 46,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "mid_extreme_top",
+      "scoreA": 95,
+      "scoreB": 382,
+      "replay": "g46.txt"
+    },
+    {
+      "gid": 47,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "GLM-5.3",
+      "scoreA": 386,
+      "scoreB": 71,
+      "replay": "g47.txt"
+    },
+    {
+      "gid": 48,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "strong_balanced",
+      "scoreA": 33,
+      "scoreB": 335,
+      "replay": "g48.txt"
+    },
+    {
+      "gid": 49,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "GLM-5.3",
+      "scoreA": 270,
+      "scoreB": 13,
+      "replay": "g49.txt"
+    },
+    {
+      "gid": 50,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "strong_melee",
+      "scoreA": 5,
+      "scoreB": 334,
+      "replay": "g50.txt"
+    },
+    {
+      "gid": 51,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "GLM-5.3",
+      "scoreA": 298,
+      "scoreB": 10,
+      "replay": "g51.txt"
+    },
+    {
+      "gid": 52,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "strong_ranged",
+      "scoreA": 18,
+      "scoreB": 244,
+      "replay": "g52.txt"
+    },
+    {
+      "gid": 53,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "GLM-5.3",
+      "scoreA": 301,
+      "scoreB": 7,
+      "replay": "g53.txt"
+    },
+    {
+      "gid": 54,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GLM-5.3",
+      "teamB": "strong_sniper",
+      "scoreA": 18,
+      "scoreB": 360,
+      "replay": "g54.txt"
+    },
+    {
+      "gid": 55,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "GLM-5.3",
+      "scoreA": 309,
+      "scoreB": 14,
+      "replay": "g55.txt"
+    },
+    {
+      "gid": 56,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "baseline",
+      "scoreA": 120,
+      "scoreB": 314,
+      "replay": "g56.txt"
+    },
+    {
+      "gid": 57,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 341,
+      "scoreB": 159,
+      "replay": "g57.txt"
+    },
+    {
+      "gid": 58,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "mid_balanced",
+      "scoreA": 165,
+      "scoreB": 297,
+      "replay": "g58.txt"
+    },
+    {
+      "gid": 59,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 348,
+      "scoreB": 76,
+      "replay": "g59.txt"
+    },
+    {
+      "gid": 60,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "mid_extreme_top",
+      "scoreA": 100,
+      "scoreB": 357,
+      "replay": "g60.txt"
+    },
+    {
+      "gid": 61,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 342,
+      "scoreB": 193,
+      "replay": "g61.txt"
+    },
+    {
+      "gid": 62,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "strong_balanced",
+      "scoreA": 109,
+      "scoreB": 320,
+      "replay": "g62.txt"
+    },
+    {
+      "gid": 63,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 288,
+      "scoreB": 95,
+      "replay": "g63.txt"
+    },
+    {
+      "gid": 64,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "strong_melee",
+      "scoreA": 145,
+      "scoreB": 313,
+      "replay": "g64.txt"
+    },
+    {
+      "gid": 65,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 265,
+      "scoreB": 112,
+      "replay": "g65.txt"
+    },
+    {
+      "gid": 66,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "strong_ranged",
+      "scoreA": 74,
+      "scoreB": 309,
+      "replay": "g66.txt"
+    },
+    {
+      "gid": 67,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 296,
+      "scoreB": 40,
+      "replay": "g67.txt"
+    },
+    {
+      "gid": 68,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Qwen-4-Max",
+      "teamB": "strong_sniper",
+      "scoreA": 88,
+      "scoreB": 334,
+      "replay": "g68.txt"
+    },
+    {
+      "gid": 69,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "Qwen-4-Max",
+      "scoreA": 365,
+      "scoreB": 49,
+      "replay": "g69.txt"
+    },
+    {
+      "gid": 70,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "baseline",
+      "scoreA": 338,
+      "scoreB": 25,
+      "replay": "g70.txt"
+    },
+    {
+      "gid": 71,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 71,
+      "scoreB": 338,
+      "replay": "g71.txt"
+    },
+    {
+      "gid": 72,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "mid_balanced",
+      "scoreA": 130,
+      "scoreB": 67,
+      "replay": "g72.txt"
+    },
+    {
+      "gid": 73,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 45,
+      "scoreB": 84,
+      "replay": "g73.txt"
+    },
+    {
+      "gid": 74,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "mid_extreme_top",
+      "scoreA": 118,
+      "scoreB": 96,
+      "replay": "g74.txt"
+    },
+    {
+      "gid": 75,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 37,
+      "scoreB": 121,
+      "replay": "g75.txt"
+    },
+    {
+      "gid": 76,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "strong_balanced",
+      "scoreA": 171,
+      "scoreB": 134,
+      "replay": "g76.txt"
+    },
+    {
+      "gid": 77,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 124,
+      "scoreB": 101,
+      "replay": "g77.txt"
+    },
+    {
+      "gid": 78,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "strong_melee",
+      "scoreA": 48,
+      "scoreB": 86,
+      "replay": "g78.txt"
+    },
+    {
+      "gid": 79,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 13,
+      "scoreB": 131,
+      "replay": "g79.txt"
+    },
+    {
+      "gid": 80,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "strong_ranged",
+      "scoreA": 66,
+      "scoreB": 80,
+      "replay": "g80.txt"
+    },
+    {
+      "gid": 81,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 70,
+      "scoreB": 129,
+      "replay": "g81.txt"
+    },
+    {
+      "gid": 82,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Neon",
+      "teamB": "strong_sniper",
+      "scoreA": 123,
+      "scoreB": 126,
+      "replay": "g82.txt"
+    },
+    {
+      "gid": 83,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "Gemini-4-Neon",
+      "scoreA": 138,
+      "scoreB": 185,
+      "replay": "g83.txt"
+    },
+    {
+      "gid": 84,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "baseline",
+      "scoreA": 426,
+      "scoreB": 43,
+      "replay": "g84.txt"
+    },
+    {
+      "gid": 85,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 149,
+      "scoreB": 417,
+      "replay": "g85.txt"
+    },
+    {
+      "gid": 86,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "mid_balanced",
+      "scoreA": 218,
+      "scoreB": 177,
+      "replay": "g86.txt"
+    },
+    {
+      "gid": 87,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 162,
+      "scoreB": 257,
+      "replay": "g87.txt"
+    },
+    {
+      "gid": 88,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "mid_extreme_top",
+      "scoreA": 218,
+      "scoreB": 204,
+      "replay": "g88.txt"
+    },
+    {
+      "gid": 89,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 192,
+      "scoreB": 246,
+      "replay": "g89.txt"
+    },
+    {
+      "gid": 90,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "strong_balanced",
+      "scoreA": 125,
+      "scoreB": 222,
+      "replay": "g90.txt"
+    },
+    {
+      "gid": 91,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 176,
+      "scoreB": 218,
+      "replay": "g91.txt"
+    },
+    {
+      "gid": 92,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "strong_melee",
+      "scoreA": 227,
+      "scoreB": 227,
+      "replay": "g92.txt"
+    },
+    {
+      "gid": 93,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 259,
+      "scoreB": 131,
+      "replay": "g93.txt"
+    },
+    {
+      "gid": 94,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "strong_ranged",
+      "scoreA": 136,
+      "scoreB": 209,
+      "replay": "g94.txt"
+    },
+    {
+      "gid": 95,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 157,
+      "scoreB": 232,
+      "replay": "g95.txt"
+    },
+    {
+      "gid": 96,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Sol",
+      "teamB": "strong_sniper",
+      "scoreA": 138,
+      "scoreB": 209,
+      "replay": "g96.txt"
+    },
+    {
+      "gid": 97,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "GPT-6.2-Sol",
+      "scoreA": 200,
+      "scoreB": 175,
+      "replay": "g97.txt"
+    },
+    {
+      "gid": 98,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "baseline",
+      "scoreA": 165,
+      "scoreB": 273,
+      "replay": "g98.txt"
+    },
+    {
+      "gid": 99,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "Step-5",
+      "scoreA": 278,
+      "scoreB": 157,
+      "replay": "g99.txt"
+    },
+    {
+      "gid": 100,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "mid_balanced",
+      "scoreA": 243,
+      "scoreB": 199,
+      "replay": "g100.txt"
+    },
+    {
+      "gid": 101,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "Step-5",
+      "scoreA": 251,
+      "scoreB": 105,
+      "replay": "g101.txt"
+    },
+    {
+      "gid": 102,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "mid_extreme_top",
+      "scoreA": 224,
+      "scoreB": 310,
+      "replay": "g102.txt"
+    },
+    {
+      "gid": 103,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "Step-5",
+      "scoreA": 402,
+      "scoreB": 62,
+      "replay": "g103.txt"
+    },
+    {
+      "gid": 104,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "strong_balanced",
+      "scoreA": 91,
+      "scoreB": 291,
+      "replay": "g104.txt"
+    },
+    {
+      "gid": 105,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "Step-5",
+      "scoreA": 228,
+      "scoreB": 107,
+      "replay": "g105.txt"
+    },
+    {
+      "gid": 106,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "strong_melee",
+      "scoreA": 87,
+      "scoreB": 346,
+      "replay": "g106.txt"
+    },
+    {
+      "gid": 107,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "Step-5",
+      "scoreA": 301,
+      "scoreB": 64,
+      "replay": "g107.txt"
+    },
+    {
+      "gid": 108,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "strong_ranged",
+      "scoreA": 82,
+      "scoreB": 257,
+      "replay": "g108.txt"
+    },
+    {
+      "gid": 109,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "Step-5",
+      "scoreA": 247,
+      "scoreB": 65,
+      "replay": "g109.txt"
+    },
+    {
+      "gid": 110,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Step-5",
+      "teamB": "strong_sniper",
+      "scoreA": 11,
+      "scoreB": 376,
+      "replay": "g110.txt"
+    },
+    {
+      "gid": 111,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "Step-5",
+      "scoreA": 367,
+      "scoreB": 38,
+      "replay": "g111.txt"
+    },
+    {
+      "gid": 112,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "baseline",
+      "scoreA": 35,
+      "scoreB": 359,
+      "replay": "g112.txt"
+    },
+    {
+      "gid": 113,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "豆包",
+      "scoreA": 402,
+      "scoreB": 7,
+      "replay": "g113.txt"
+    },
+    {
+      "gid": 114,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "mid_balanced",
+      "scoreA": 13,
+      "scoreB": 324,
+      "replay": "g114.txt"
+    },
+    {
+      "gid": 115,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "豆包",
+      "scoreA": 334,
+      "scoreB": 50,
+      "replay": "g115.txt"
+    },
+    {
+      "gid": 116,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "mid_extreme_top",
+      "scoreA": 80,
+      "scoreB": 409,
+      "replay": "g116.txt"
+    },
+    {
+      "gid": 117,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "豆包",
+      "scoreA": 423,
+      "scoreB": 26,
+      "replay": "g117.txt"
+    },
+    {
+      "gid": 118,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "strong_balanced",
+      "scoreA": 7,
+      "scoreB": 352,
+      "replay": "g118.txt"
+    },
+    {
+      "gid": 119,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "豆包",
+      "scoreA": 350,
+      "scoreB": 7,
+      "replay": "g119.txt"
+    },
+    {
+      "gid": 120,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "strong_melee",
+      "scoreA": 5,
+      "scoreB": 364,
+      "replay": "g120.txt"
+    },
+    {
+      "gid": 121,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "豆包",
+      "scoreA": 366,
+      "scoreB": 13,
+      "replay": "g121.txt"
+    },
+    {
+      "gid": 122,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "strong_ranged",
+      "scoreA": 9,
+      "scoreB": 310,
+      "replay": "g122.txt"
+    },
+    {
+      "gid": 123,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "豆包",
+      "scoreA": 294,
+      "scoreB": 117,
+      "replay": "g123.txt"
+    },
+    {
+      "gid": 124,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "豆包",
+      "teamB": "strong_sniper",
+      "scoreA": 9,
+      "scoreB": 416,
+      "replay": "g124.txt"
+    },
+    {
+      "gid": 125,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "豆包",
+      "scoreA": 367,
+      "scoreB": 15,
+      "replay": "g125.txt"
+    },
+    {
+      "gid": 126,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "baseline",
+      "scoreA": 284,
+      "scoreB": 177,
+      "replay": "g126.txt"
+    },
+    {
+      "gid": 127,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 145,
+      "scoreB": 295,
+      "replay": "g127.txt"
+    },
+    {
+      "gid": 128,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "mid_balanced",
+      "scoreA": 180,
+      "scoreB": 194,
+      "replay": "g128.txt"
+    },
+    {
+      "gid": 129,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 187,
+      "scoreB": 140,
+      "replay": "g129.txt"
+    },
+    {
+      "gid": 130,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "mid_extreme_top",
+      "scoreA": 148,
+      "scoreB": 155,
+      "replay": "g130.txt"
+    },
+    {
+      "gid": 131,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 120,
+      "scoreB": 188,
+      "replay": "g131.txt"
+    },
+    {
+      "gid": 132,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "strong_balanced",
+      "scoreA": 116,
+      "scoreB": 155,
+      "replay": "g132.txt"
+    },
+    {
+      "gid": 133,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 162,
+      "scoreB": 129,
+      "replay": "g133.txt"
+    },
+    {
+      "gid": 134,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "strong_melee",
+      "scoreA": 113,
+      "scoreB": 215,
+      "replay": "g134.txt"
+    },
+    {
+      "gid": 135,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 176,
+      "scoreB": 145,
+      "replay": "g135.txt"
+    },
+    {
+      "gid": 136,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "strong_ranged",
+      "scoreA": 96,
+      "scoreB": 133,
+      "replay": "g136.txt"
+    },
+    {
+      "gid": 137,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 155,
+      "scoreB": 60,
+      "replay": "g137.txt"
+    },
+    {
+      "gid": 138,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Gemini-4-Carbon",
+      "teamB": "strong_sniper",
+      "scoreA": 94,
+      "scoreB": 210,
+      "replay": "g138.txt"
+    },
+    {
+      "gid": 139,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "Gemini-4-Carbon",
+      "scoreA": 169,
+      "scoreB": 42,
+      "replay": "g139.txt"
+    },
+    {
+      "gid": 140,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "baseline",
+      "scoreA": 426,
+      "scoreB": 39,
+      "replay": "g140.txt"
+    },
+    {
+      "gid": 141,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 4,
+      "scoreB": 480,
+      "replay": "g141.txt"
+    },
+    {
+      "gid": 142,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "mid_balanced",
+      "scoreA": 322,
+      "scoreB": 61,
+      "replay": "g142.txt"
+    },
+    {
+      "gid": 143,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 84,
+      "scoreB": 286,
+      "replay": "g143.txt"
+    },
+    {
+      "gid": 144,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "mid_extreme_top",
+      "scoreA": 283,
+      "scoreB": 108,
+      "replay": "g144.txt"
+    },
+    {
+      "gid": 145,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 98,
+      "scoreB": 327,
+      "replay": "g145.txt"
+    },
+    {
+      "gid": 146,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "strong_balanced",
+      "scoreA": 271,
+      "scoreB": 55,
+      "replay": "g146.txt"
+    },
+    {
+      "gid": 147,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 134,
+      "scoreB": 195,
+      "replay": "g147.txt"
+    },
+    {
+      "gid": 148,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "strong_melee",
+      "scoreA": 251,
+      "scoreB": 113,
+      "replay": "g148.txt"
+    },
+    {
+      "gid": 149,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 98,
+      "scoreB": 229,
+      "replay": "g149.txt"
+    },
+    {
+      "gid": 150,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "strong_ranged",
+      "scoreA": 295,
+      "scoreB": 69,
+      "replay": "g150.txt"
+    },
+    {
+      "gid": 151,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 74,
+      "scoreB": 239,
+      "replay": "g151.txt"
+    },
+    {
+      "gid": 152,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "GPT-6.2-Astra",
+      "teamB": "strong_sniper",
+      "scoreA": 237,
+      "scoreB": 96,
+      "replay": "g152.txt"
+    },
+    {
+      "gid": 153,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "GPT-6.2-Astra",
+      "scoreA": 41,
+      "scoreB": 274,
+      "replay": "g153.txt"
+    },
+    {
+      "gid": 154,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "baseline",
+      "scoreA": 178,
+      "scoreB": 207,
+      "replay": "g154.txt"
+    },
+    {
+      "gid": 155,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "baseline",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 188,
+      "scoreB": 163,
+      "replay": "g155.txt"
+    },
+    {
+      "gid": 156,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "mid_balanced",
+      "scoreA": 213,
+      "scoreB": 221,
+      "replay": "g156.txt"
+    },
+    {
+      "gid": 157,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_balanced",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 162,
+      "scoreB": 172,
+      "replay": "g157.txt"
+    },
+    {
+      "gid": 158,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "mid_extreme_top",
+      "scoreA": 252,
+      "scoreB": 132,
+      "replay": "g158.txt"
+    },
+    {
+      "gid": 159,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "mid_extreme_top",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 146,
+      "scoreB": 248,
+      "replay": "g159.txt"
+    },
+    {
+      "gid": 160,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "strong_balanced",
+      "scoreA": 213,
+      "scoreB": 143,
+      "replay": "g160.txt"
+    },
+    {
+      "gid": 161,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_balanced",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 169,
+      "scoreB": 234,
+      "replay": "g161.txt"
+    },
+    {
+      "gid": 162,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "strong_melee",
+      "scoreA": 245,
+      "scoreB": 210,
+      "replay": "g162.txt"
+    },
+    {
+      "gid": 163,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_melee",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 220,
+      "scoreB": 266,
+      "replay": "g163.txt"
+    },
+    {
+      "gid": 164,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "strong_ranged",
+      "scoreA": 75,
+      "scoreB": 170,
+      "replay": "g164.txt"
+    },
+    {
+      "gid": 165,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_ranged",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 184,
+      "scoreB": 103,
+      "replay": "g165.txt"
+    },
+    {
+      "gid": 166,
+      "seed": 1001,
+      "round_idx": 0,
+      "teamA": "Claude-Opus-5.5",
+      "teamB": "strong_sniper",
+      "scoreA": 103,
+      "scoreB": 280,
+      "replay": "g166.txt"
+    },
+    {
+      "gid": 167,
+      "seed": 1002,
+      "round_idx": 1,
+      "teamA": "strong_sniper",
+      "teamB": "Claude-Opus-5.5",
+      "scoreA": 215,
+      "scoreB": 106,
+      "replay": "g167.txt"
+    }
+  ],
+  "baseline_elo": 0
+}

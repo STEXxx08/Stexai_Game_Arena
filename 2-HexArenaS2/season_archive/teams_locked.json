@@ -1,0 +1,148 @@
+{
+  "format": "s2",
+  "players": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+  ],
+  "teams": [
+    {
+      "team_id": "Team1",
+      "name": "Team1",
+      "team_name": "Team1",
+      "members": [
+        "4",
+        "12"
+      ],
+      "member_ranks": [
+        1,
+        12
+      ],
+      "seat_rule": "halftime_paired",
+      "seat_by_player": {
+        "4": 0,
+        "12": 1
+      },
+      "source": "halftime_paired"
+    },
+    {
+      "team_id": "Team2",
+      "name": "Team2",
+      "team_name": "Team2",
+      "members": [
+        "5",
+        "7"
+      ],
+      "member_ranks": [
+        2,
+        11
+      ],
+      "seat_rule": "halftime_paired",
+      "seat_by_player": {
+        "5": 0,
+        "7": 1
+      },
+      "source": "halftime_paired"
+    },
+    {
+      "team_id": "Team3",
+      "name": "Team3",
+      "team_name": "Team3",
+      "members": [
+        "3",
+        "9"
+      ],
+      "member_ranks": [
+        3,
+        10
+      ],
+      "seat_rule": "halftime_paired",
+      "seat_by_player": {
+        "3": 0,
+        "9": 1
+      },
+      "source": "halftime_paired"
+    },
+    {
+      "team_id": "Team4",
+      "name": "Team4",
+      "team_name": "Team4",
+      "members": [
+        "1",
+        "11"
+      ],
+      "member_ranks": [
+        4,
+        9
+      ],
+      "seat_rule": "halftime_paired",
+      "seat_by_player": {
+        "1": 0,
+        "11": 1
+      },
+      "source": "halftime_paired"
+    },
+    {
+      "team_id": "Team5",
+      "name": "Team5",
+      "team_name": "Team5",
+      "members": [
+        "2",
+        "10"
+      ],
+      "member_ranks": [
+        5,
+        8
+      ],
+      "seat_rule": "halftime_paired",
+      "seat_by_player": {
+        "2": 0,
+        "10": 1
+      },
+      "source": "halftime_paired"
+    },
+    {
+      "team_id": "Team6",
+      "name": "Team6",
+      "team_name": "Team6",
+      "members": [
+        "6",
+        "8"
+      ],
+      "member_ranks": [
+        6,
+        7
+      ],
+      "seat_rule": "halftime_paired",
+      "seat_by_player": {
+        "6": 0,
+        "8": 1
+      },
+      "source": "halftime_paired"
+    }
+  ],
+  "halftime_ranks": {
+    "4": 1,
+    "5": 2,
+    "3": 3,
+    "1": 4,
+    "2": 5,
+    "6": 6,
+    "8": 7,
+    "10": 8,
+    "11": 9,
+    "9": 10,
+    "7": 11,
+    "12": 12
+  },
+  "match_start": null
+}

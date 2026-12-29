@@ -1,0 +1,25 @@
+{
+  "player_id": 7,
+  "teams": [
+    {
+      "team_name": "磐锋",
+      "members": [
+        1,
+        7,
+        4
+      ]
+    },
+    {
+      "team_name": "河隼",
+      "members": [
+        3,
+        7,
+        2
+      ]
+    }
+  ],
+  "solo": {
+    "mode": "single",
+    "program": "submission/solo.cpp"
+  }
+}

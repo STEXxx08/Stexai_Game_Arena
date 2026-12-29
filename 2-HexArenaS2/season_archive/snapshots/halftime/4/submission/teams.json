@@ -1,0 +1,23 @@
+{
+  "player_id": "4",
+  "payload": {
+    "mode": "single",
+    "program": "submission/p4.cpp",
+    "programs": [
+      "submission/payload_1.cpp",
+      "submission/payload_2.cpp",
+      "submission/payload_3.cpp"
+    ]
+  },
+  "crown": {
+    "mode": "single",
+    "program": "submission/p4.cpp",
+    "programs": [
+      "submission/crown_1.cpp",
+      "submission/crown_2.cpp"
+    ]
+  },
+  "team_crown": {
+    "program": "submission/team_crown.cpp"
+  }
+}

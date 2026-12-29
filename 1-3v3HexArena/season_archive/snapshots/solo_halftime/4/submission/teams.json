@@ -1,0 +1,8 @@
+{
+  "player_id": 4,
+  "teams": [],
+  "solo": {
+    "mode": "single",
+    "program": "submission/solo.cpp"
+  }
+}

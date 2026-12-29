@@ -1,0 +1,17 @@
+{
+  "player_id": 4,
+  "teams": [
+    {
+      "members": [1, 7, 4],
+      "team_name": "磐锋"
+    },
+    {
+      "members": [6, 8, 4],
+      "team_name": "Aegis"
+    }
+  ],
+  "solo": {
+    "mode": "single",
+    "program": "submission/solo.cpp"
+  }
+}

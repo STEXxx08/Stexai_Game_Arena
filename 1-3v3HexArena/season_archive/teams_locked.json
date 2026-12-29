@@ -1,0 +1,192 @@
+{
+  "players": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "teams": [
+    {
+      "team_id": "Atlas",
+      "name": "Atlas",
+      "team_name": "Atlas",
+      "members": [
+        "3",
+        "1",
+        "8"
+      ],
+      "seat_rule": "declared",
+      "programs": {
+        "3": "submission/team_Atlas.cpp",
+        "1": "submission/team_Atlas.cpp",
+        "8": "submission/team_Atlas.cpp"
+      },
+      "source": "mutual",
+      "seat_by_player": {
+        "3": 0,
+        "1": 1,
+        "8": 2
+      }
+    },
+    {
+      "team_id": "磐锋",
+      "name": "磐锋",
+      "team_name": "磐锋",
+      "members": [
+        "1",
+        "7",
+        "4"
+      ],
+      "seat_rule": "declared",
+      "programs": {
+        "1": "submission/team_磐锋.cpp",
+        "7": "submission/team_磐锋.cpp",
+        "4": "submission/team_磐锋.cpp"
+      },
+      "source": "mutual",
+      "seat_by_player": {
+        "1": 0,
+        "7": 1,
+        "4": 2
+      }
+    },
+    {
+      "team_id": "河隼",
+      "name": "河隼",
+      "team_name": "河隼",
+      "members": [
+        "3",
+        "7",
+        "2"
+      ],
+      "seat_rule": "declared",
+      "programs": {
+        "3": "submission/team_河隼.cpp",
+        "7": "submission/team_河隼.cpp",
+        "2": "submission/team_河隼.cpp"
+      },
+      "source": "mutual",
+      "seat_by_player": {
+        "3": 0,
+        "7": 1,
+        "2": 2
+      }
+    },
+    {
+      "team_id": "Nova",
+      "name": "Nova",
+      "team_name": "Nova",
+      "members": [
+        "6",
+        "2",
+        "5"
+      ],
+      "seat_rule": "declared",
+      "programs": {
+        "6": "submission/team_Nova.cpp",
+        "2": "submission/team_Nova.cpp",
+        "5": "submission/team_Nova.cpp"
+      },
+      "source": "mutual",
+      "seat_by_player": {
+        "6": 0,
+        "2": 1,
+        "5": 2
+      }
+    },
+    {
+      "team_id": "Aegis",
+      "name": "Aegis",
+      "team_name": "Aegis",
+      "members": [
+        "6",
+        "8",
+        "4"
+      ],
+      "seat_rule": "declared",
+      "programs": {
+        "6": "submission/team_Aegis.cpp",
+        "8": "submission/team_Aegis.cpp",
+        "4": "submission/team_Aegis.cpp"
+      },
+      "source": "mutual",
+      "seat_by_player": {
+        "6": 0,
+        "8": 1,
+        "4": 2
+      }
+    },
+    {
+      "team_id": "龙",
+      "name": "龙",
+      "team_name": "龙",
+      "members": [
+        "5",
+        "9",
+        "baseline"
+      ],
+      "seat_rule": "manual",
+      "programs": {
+        "5": "submission/solo.cpp",
+        "9": "submission/solo.cpp"
+      },
+      "source": "manual",
+      "seat_by_player": {
+        "5": 0,
+        "9": 1
+      }
+    }
+  ],
+  "player_team_count": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 1
+  },
+  "program_reviews": [],
+  "declaration_status": {
+    "1": {
+      "Atlas": "申报成功",
+      "磐锋": "申报成功"
+    },
+    "2": {
+      "河隼": "申报成功",
+      "Nova": "申报成功"
+    },
+    "3": {
+      "Atlas": "申报成功",
+      "河隼": "申报成功"
+    },
+    "4": {
+      "磐锋": "申报成功",
+      "Aegis": "申报成功"
+    },
+    "5": {
+      "Nova": "申报成功"
+    },
+    "6": {
+      "Aegis": "申报成功",
+      "Nova": "申报成功"
+    },
+    "7": {
+      "磐锋": "申报成功",
+      "河隼": "申报成功"
+    },
+    "8": {
+      "Atlas": "申报成功",
+      "Aegis": "申报成功"
+    },
+    "9": {}
+  },
+  "match_start": "2026-12-13T01:32:56.519218+00:00"
+}
